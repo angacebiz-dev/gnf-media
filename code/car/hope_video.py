@@ -10,11 +10,11 @@ files = sorted(glob.glob(f"{sd}/{spec['id']}_*.png"))
 assert len(files) == len(slides), (len(files), len(slides))
 def dur(s):
     k = s["kind"]
-    if k == "hook": return 3.5
+    if k == "hook": return 3.0
     if k in ("verse", "single"):
         w = len(s["text"].split()) + len((s.get("note") or "").split())
-        return min(10.0 if k == "verse" else 11.0, max(5.0 if k == "verse" else 8.0, 2.6 + 0.30 * w))
-    if k == "hope": return 5.0
+        return min(8.0 if k == "verse" else 11.0, max(4.5 if k == "verse" else 8.0, 1.8 + 0.23 * w))
+    if k == "hope": return 4.5
     return 4.5
 X = 0.6; fps = 30
 ds = [dur(s) for s in slides]
