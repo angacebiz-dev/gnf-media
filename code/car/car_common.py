@@ -1,6 +1,6 @@
 import json, sys, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance, ImageOps
-W, H, CX = 1080, 1920, 515
+W, H, CX = 1080, int(os.environ.get('CAR_H', 1920)), 515
 F = "fonts/fontsource-cormorant-garamond-5.3.0/package/files/"
 M = "fonts/fontsource-montserrat-5.3.0/package/files/"
 SERIF_B, SERIF_I = F + "cormorant-garamond-latin-700-normal.woff", F + "cormorant-garamond-latin-600-italic.woff"
