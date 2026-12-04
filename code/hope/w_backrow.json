@@ -1,0 +1,57 @@
+{
+ "id": "w_backrow",
+ "bw": true,
+ "ig_cta": "The back row still counts.",
+ "title": "Some Sundays you just sit in the back",
+ "slides": [
+  {
+   "kind": "hook",
+   "img": "ai/somber/03_empty_church_00001_.png",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "bright": 1.0,
+   "cy": 330,
+   "scrim": 0.3,
+   "swipe": "",
+   "text": "Some Sundays you just sit in the back.",
+   "tk_cy": 620
+  },
+  {
+   "kind": "verse",
+   "img": "ai/somber/03_empty_church_00002_.png",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "bright": 0.55,
+   "ref": "Luke 18:13",
+   "text": "But the tax collector stood at a distance, unwilling even to lift up his eyes to heaven. Instead, he beat his breast and said, 'God, have mercy on me, a sinner!'",
+   "note": "He stood in the back too."
+  },
+  {
+   "kind": "verse",
+   "img": "ai/somber/02_cross_rain_00001_.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "bright": 0.55,
+   "ref": "Luke 18:14",
+   "text": "I tell you, this man, rather than the Pharisee, went home justified.",
+   "note": "Jesus said he was the one who went home right with God."
+  },
+  {
+   "kind": "cta",
+   "img": "ai/somber/03_empty_church_00001_.png",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "bright": 0.7,
+   "cy": 330,
+   "tk_cy": 620
+  }
+ ]
+}

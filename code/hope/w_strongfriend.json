@@ -1,0 +1,57 @@
+{
+ "id": "w_strongfriend",
+ "bw": true,
+ "ig_cta": "Check on your strong friend.",
+ "title": "The strong friend is tired too",
+ "slides": [
+  {
+   "kind": "hook",
+   "img": "ai/somber/07_angel_shoulder_00001_.png",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "bright": 1.0,
+   "cy": 330,
+   "scrim": 0.3,
+   "swipe": "",
+   "text": "The strong friend is tired too.",
+   "tk_cy": 480
+  },
+  {
+   "kind": "verse",
+   "img": "ai/somber/07_angel_shoulder_00002_.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "bright": 0.55,
+   "ref": "Psalm 69:3",
+   "text": "I am weary from my crying; my throat is parched. My eyes fail, looking for my God.",
+   "note": "Strong people cry too. David did."
+  },
+  {
+   "kind": "verse",
+   "img": "ai/somber/03_empty_church_00002_.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "bright": 0.55,
+   "ref": "Psalm 55:22",
+   "text": "Cast your burden upon the LORD and He will sustain you; He will never let the righteous be shaken.",
+   "note": "You were never meant to carry everyone."
+  },
+  {
+   "kind": "cta",
+   "img": "ai/somber/07_angel_shoulder_00001_.png",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "bright": 0.7,
+   "cy": 330,
+   "tk_cy": 480
+  }
+ ]
+}

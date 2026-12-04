@@ -42,11 +42,11 @@ if __name__ == "__main__":
     for i, s in enumerate(spec["slides"], 1):
         c = (bw_bg if spec.get("bw") else warm_bg)(s["img"], s.get("focus", (0.5, 0.5)), s.get("bright", 0.92 if not spec.get("bw") else 0.85))
         if s["kind"] == "hook":
-            t = s["text"].upper(); top, bot = block(c, t, fitfont(c, t, BLACK, 100, 880, 5), s.get("cy", 900), width=880, scrim=0.42)
+            t = s["text"].upper(); top, bot = block(c, t, fitfont(c, t, BLACK, 100, 880, 5), s.get("tk_cy", s.get("cy", 900)), width=880, scrim=0.42)
             if s.get("label"): lab(c, s["label"], top - 110)
             if s.get("sub"): block(c, s["sub"], fnt(SANS_B, 46), bot + 120, width=800, fill=YELLOW, scrim=0.3, stroke=3)
         elif s["kind"] == "verse":
-            ft = fitfont(c, s["text"], SERIF_I, 84, 840, 8); top, bot = block(c, s["text"], ft, s.get("cy", 900), width=840, scrim=0.5)
+            ft = fitfont(c, s["text"], SERIF_I, 84, 840, 8); top, bot = block(c, s["text"], ft, s.get("tk_cy", s.get("cy", 900)), width=840, scrim=0.5)
             block(c, s["ref"], fnt(SANS_B, 84 if len(s["ref"]) <= 15 else 70), top - 120, fill=YELLOW, scrim=0, stroke=6)
             if s.get("label"): lab(c, s["label"], max(300, top - 230))
             if s.get("n"): lab(c, s["n"], max(300, top - 210), (255, 255, 255))
@@ -55,8 +55,10 @@ if __name__ == "__main__":
             ft = fitfont(c, s["text"], SERIF_B, 92, 860, 7); top, bot = block(c, s["text"], ft, s.get("cy", 930), width=860, scrim=0.45, gap=1.12)
             lab(c, s.get("label", "HERE'S THE HOPE"), top - 110)
         elif s["kind"] == "cta":
-            t = s["text"].upper(); top, bot = block(c, t, fitfont(c, t, BLACK, 88, 880, 5), 800, width=880, scrim=0.42)
-            t2, b2 = block(c, s["amen"], fnt(SANS_B, 52), bot + 150, width=760, fill=YELLOW, scrim=0.3, stroke=3)
+            t = (s.get("text") or spec.get("ig_cta", "")).upper(); top, bot = block(c, t, fitfont(c, t, BLACK, 88, 880, 5), s.get("tk_cy", s.get("cy", 800)), width=880, scrim=0.42)
+            if s.get("amen"):
+                t2, b2 = block(c, s["amen"], fnt(SANS_B, 52), bot + 150, width=760, fill=YELLOW, scrim=0.3, stroke=3)
+            else: b2 = bot + 40
             block(c, "Follow for a verse every day", fnt(SANS, 42), b2 + 110, scrim=0)
         block(c, "@GODNOFILTER", fnt(SANS_B, 30), 215, fill=(255, 255, 255), scrim=0, stroke=2)
         fn = f"{od}/{spec['id']}_{i:02d}.png"; c.save(fn, optimize=True); print(fn)

@@ -1,0 +1,57 @@
+{
+ "id": "w_storm",
+ "bw": true,
+ "ig_cta": "He's in the boat with you.",
+ "title": "Even the disciples asked if He cared",
+ "slides": [
+  {
+   "kind": "hook",
+   "img": "ai/somber/10_storm_boat_00001_.png",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "bright": 1.0,
+   "cy": 330,
+   "scrim": 0.3,
+   "swipe": "",
+   "text": "Even the disciples asked if He cared.",
+   "tk_cy": 620
+  },
+  {
+   "kind": "verse",
+   "img": "ai/somber/10_storm_boat_00002_.png",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "bright": 0.55,
+   "ref": "Mark 4:38",
+   "text": "But Jesus was in the stern, sleeping on the cushion. So they woke Him and said, \"Teacher, don't You care that we are perishing?\"",
+   "note": "Same boat. Same storm. Asleep."
+  },
+  {
+   "kind": "verse",
+   "img": "ai/somber/10_storm_boat_00001_.png",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "bright": 0.55,
+   "ref": "Mark 4:39",
+   "text": "Then Jesus got up and rebuked the wind and the sea. \"Silence!\" He commanded. \"Be still!\" And the wind died down, and it was perfectly calm.",
+   "note": "One word, and it was perfectly calm."
+  },
+  {
+   "kind": "cta",
+   "img": "ai/somber/10_storm_boat_00002_.png",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "bright": 0.7,
+   "cy": 330,
+   "tk_cy": 620
+  }
+ ]
+}

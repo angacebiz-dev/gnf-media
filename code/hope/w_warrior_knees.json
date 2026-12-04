@@ -1,0 +1,69 @@
+{
+ "id": "w_warrior_knees",
+ "bw": true,
+ "ig_cta": "You're tired. You're not defeated.",
+ "slides": [
+  {
+   "kind": "hook",
+   "img": "ai/warrior_kneel_01.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "bright": 1.0,
+   "cy": 250,
+   "scrim": 0.25,
+   "swipe": "",
+   "text": "Some battles you fight on your knees.",
+   "tk_cy": 620
+  },
+  {
+   "kind": "verse",
+   "img": "ai/warrior_kneel_01.jpg",
+   "focus": [
+    0.5,
+    0.15
+   ],
+   "bright": 0.6,
+   "ref": "Psalm 6:6",
+   "text": "I am weary from groaning; all night I flood my bed with weeping and drench my couch with tears.",
+   "note": "David wrote this. A warrior king."
+  },
+  {
+   "kind": "verse",
+   "img": "ai/somber/01_angel_steps_00002_.png",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "bright": 0.55,
+   "ref": "Psalm 13:1",
+   "text": "How long, O LORD? Will You forget me forever? How long will You hide Your face from me?",
+   "note": "Even David asked how long."
+  },
+  {
+   "kind": "verse",
+   "img": "ai/somber/01_angel_steps_00001_.png",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "bright": 0.55,
+   "ref": "2 Corinthians 4:8-9",
+   "text": "We are hard pressed on all sides, but not crushed; perplexed, but not in despair; persecuted, but not forsaken; struck down, but not destroyed.",
+   "note": "Struck down. Not destroyed."
+  },
+  {
+   "kind": "cta",
+   "img": "ai/warrior_kneel_01.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "bright": 0.7,
+   "cy": 250,
+   "tk_cy": 620
+  }
+ ],
+ "title": "Some battles you fight on your knees"
+}
