@@ -34,7 +34,10 @@ for i in range(1, len(parts)):
     off += ds[i - 1]
     lab = f"[v{i}]"; fc.append(f"{last}[{i}:v]xfade=transition=fade:duration={X}:offset={off - X * 0 :.3f}{lab}"); last = lab
 music = f"{tmp}/music.wav"
-subprocess.run(["python3", f"{here}/hope_music.py", music, f"{total + 0.5:.2f}", str(seed)], check=True, capture_output=True)
+if os.environ.get("MUSIC") == "somber":  # minor-key felt piano for somber/B&W posts
+    subprocess.run(["python3", f"{here}/../somber.py", music, f"{total + 0.5:.2f}", "", str(seed)], check=True, capture_output=True)
+else:
+    subprocess.run(["python3", f"{here}/hope_music.py", music, f"{total + 0.5:.2f}", str(seed)], check=True, capture_output=True)
 vf = ";".join(fc) if fc else "[0:v]copy[v0]"
 vlast = last if fc else "[v0]"
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-i", music, "-filter_complex", vf,

@@ -1,0 +1,72 @@
+{
+ "id": "s_2026-12-05_knees",
+ "bw": true,
+ "title": "If you're on your knees tonight",
+ "ig_cta": "Kneeling is not losing.",
+ "slides": [
+  {
+   "kind": "hook",
+   "img": "sc_joshua/img/rembrandt.jpg",
+   "focus": [
+    0.56,
+    0.6
+   ],
+   "text": "If you're on your knees tonight, read this.",
+   "bright": 1.2,
+   "cy": 520
+  },
+  {
+   "kind": "verse",
+   "img": "sc_joshua/img/rembrandt.jpg",
+   "focus": [
+    0.56,
+    0.62
+   ],
+   "ref": "Luke 22:43",
+   "text": "Then an angel from heaven appeared to Him and strengthened Him.",
+   "note": "Even Jesus was strengthened on His knees.",
+   "bright": 1.15
+  },
+  {
+   "kind": "verse",
+   "img": "sc_joshua/img/durer.jpg",
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "ref": "Psalm 34:18",
+   "text": "The LORD is near to the brokenhearted; He saves the contrite in spirit.",
+   "note": "Near. Not watching from far off."
+  },
+  {
+   "kind": "verse",
+   "img": "sc_joshua/img/michael.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "ref": "Exodus 14:14",
+   "text": "The LORD will fight for you; you need only to be still.",
+   "note": "Be still. He fights."
+  },
+  {
+   "kind": "hope",
+   "img": "sc_joshua/img/caspar.jpg",
+   "focus": [
+    0.3,
+    0.55
+   ],
+   "text": "Kneeling isn't losing. It's where the strength comes from."
+  },
+  {
+   "kind": "cta",
+   "img": "sc_joshua/img/mortier.jpg",
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "text": "You are still in this fight",
+   "amen": "And you're not fighting alone."
+  }
+ ]
+}

@@ -20,6 +20,19 @@ def warm_bg(path, focus, bright=0.92):
     dark = ImageEnhance.Brightness(im).enhance(0.62)
     return Image.composite(im, dark, v)
 
+def bw_bg(path, focus, bright=0.85):
+    """Somber black-and-white treatment for engravings (Lodo, Dec 4: try somber too)."""
+    im = ImageOps.grayscale(Image.open(path).convert("RGB")); im = ImageOps.autocontrast(im, cutoff=1)
+    im = ImageEnhance.Contrast(im.convert("RGB")).enhance(1.15)
+    sc = max(W / im.width, H / im.height)
+    im = im.resize((round(im.width * sc) + 1, round(im.height * sc) + 1), Image.LANCZOS)
+    fx, fy = focus
+    x0 = min(max(0, int(fx * im.width - W / 2)), im.width - W); y0 = min(max(0, int(fy * im.height - H / 2)), im.height - H)
+    im = im.crop((x0, y0, x0 + W, y0 + H)); im = ImageEnhance.Brightness(im).enhance(bright)
+    v = Image.new("L", (W, H), 0); d = ImageDraw.Draw(v)
+    d.ellipse((-W * 0.3, -H * 0.15, W * 1.3, H * 1.15), fill=255); v = v.filter(ImageFilter.GaussianBlur(220))
+    return Image.composite(im, ImageEnhance.Brightness(im).enhance(0.35), v)
+
 def lab(c, text, cy, fill=YELLOW):
     block(c, text, fnt(SANS_B, 36), cy, width=900, fill=fill, scrim=0.25, stroke=3)
 
@@ -27,7 +40,7 @@ if __name__ == "__main__":
     spec = json.load(open(sys.argv[1])); od = sys.argv[2]; os.makedirs(od, exist_ok=True)
     n = len(spec["slides"])
     for i, s in enumerate(spec["slides"], 1):
-        c = warm_bg(s["img"], s.get("focus", (0.5, 0.5)), s.get("bright", 0.92))
+        c = (bw_bg if spec.get("bw") else warm_bg)(s["img"], s.get("focus", (0.5, 0.5)), s.get("bright", 0.92 if not spec.get("bw") else 0.85))
         if s["kind"] == "hook":
             t = s["text"].upper(); top, bot = block(c, t, fitfont(c, t, BLACK, 100, 880, 5), s.get("cy", 900), width=880, scrim=0.42)
             if s.get("label"): lab(c, s["label"], top - 110)
