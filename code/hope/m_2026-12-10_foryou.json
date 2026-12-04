@@ -1,0 +1,34 @@
+{
+ "id": "m_2026-12-10_foryou",
+ "ig_cta": "You are known. You are loved.",
+ "slides": [
+  {
+   "kind": "hook",
+   "img": "pxh/36612667.jpg",
+   "text": "If you're seeing this, this one's for you."
+  },
+  {
+   "kind": "verse",
+   "img": "px/2044443.jpg",
+   "ref": "Jeremiah 31:3",
+   "text": "I have loved you with an everlasting love; therefore I have drawn you with loving devotion.",
+   "note": "Everlasting. Not until you mess up."
+  },
+  {
+   "kind": "verse",
+   "img": "px/515948.jpg",
+   "ref": "Isaiah 43:1",
+   "text": "Do not fear, for I have redeemed you; I have called you by your name; you are Mine!",
+   "note": "He knows your name."
+  },
+  {
+   "kind": "hope",
+   "img": "px/30736660.jpg",
+   "text": "Out of everything you could have scrolled past, you stopped here. So hear it plainly: you are His."
+  },
+  {
+   "kind": "cta",
+   "img": "pxh/30320435.jpg"
+  }
+ ]
+}

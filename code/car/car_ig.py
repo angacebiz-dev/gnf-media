@@ -21,8 +21,9 @@ if __name__ == "__main__":
             ft = fitfont(c, s["text"], SERIF_B, 84, 860, 6); top, bot = block(c, s["text"], ft, 690, width=860, scrim=0.45, gap=1.12)
             lab(c, s.get("label", "HERE'S THE HOPE"), top - 100)
         elif k == "cta":
-            t = s["text"].upper(); top, bot = block(c, t, fitfont(c, t, BLACK, 78, 880, 5), 600, width=880, scrim=0.42)
-            t2, b2 = block(c, s["amen"], fnt(SANS_B, 48), bot + 120, width=780, fill=YELLOW, scrim=0.3, stroke=3)
-            block(c, "Follow for a verse every day", fnt(SANS, 38), b2 + 90, scrim=0)
+            # Meta demotes comment/share bait (e.g. "Type Amen", "Send this to"), so IG/FB closes on a line, not an ask.
+            t = s.get("ig_cta") or spec.get("ig_cta") or "He's not finished with your story."
+            top, bot = block(c, t.upper(), fitfont(c, t.upper(), BLACK, 78, 880, 5), 620, width=880, scrim=0.42)
+            block(c, "A verse every day · @godnofilter", fnt(SANS_B, 36), bot + 110, fill=YELLOW, scrim=0.25, stroke=3)
         block(c, "@GODNOFILTER", fnt(SANS_B, 28), 1280, fill=(255, 255, 255), scrim=0, stroke=2)
-        fn = f"{od}/{spec['id']}_ig{i:02d}.jpg"; c.convert("RGB").save(fn, quality=92); print(fn)
+        fn = f"{od}/{spec['id']}_ig{i:02d}{spec.get('ver','')}.jpg"; c.convert("RGB").save(fn, quality=92); print(fn)

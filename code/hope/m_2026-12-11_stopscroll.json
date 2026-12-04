@@ -1,0 +1,34 @@
+{
+ "id": "m_2026-12-11_stopscroll",
+ "ig_cta": "Rest is allowed. He offered it first.",
+ "slides": [
+  {
+   "kind": "hook",
+   "img": "px/11509895.jpg",
+   "text": "Stop scrolling for 10 seconds. Read this slowly."
+  },
+  {
+   "kind": "verse",
+   "img": "pxh/30320435.jpg",
+   "ref": "Matthew 11:28",
+   "text": "Come to Me, all you who are weary and burdened, and I will give you rest.",
+   "note": "Weary is welcome."
+  },
+  {
+   "kind": "verse",
+   "img": "px/30736660.jpg",
+   "ref": "Isaiah 40:29",
+   "text": "He gives power to the faint and increases the strength of the weak.",
+   "note": "Faint is where He starts."
+  },
+  {
+   "kind": "hope",
+   "img": "px/515948.jpg",
+   "text": "You don't have to hold it all together tonight. You just have to come."
+  },
+  {
+   "kind": "cta",
+   "img": "pxh/36612667.jpg"
+  }
+ ]
+}
