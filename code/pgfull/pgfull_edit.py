@@ -1,6 +1,6 @@
 """Animated penguin story edit (Dec 14 2026): Wan 2.2 clips cut to narration beats + captions + music.
 python3 pgfull_edit.py <dir> <clipdir> <out.mp4>   (<clipdir>/<key>.mp4, one per @key; [test t1,t2] for stills)"""
-import json, sys, subprocess, re
+import json, sys, subprocess, re, os
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 DIR, CL, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
@@ -17,7 +17,7 @@ _c = {}
 def clip(key):
     if key not in _c:
         if len(_c) > 3: _c.pop(next(iter(_c)))
-        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", f"{CL}/{key}.mp4", "-vf", f"scale={W}:{H}:flags=lanczos", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True).stdout
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", (f"{CL}/{key}.mp4" if os.path.exists(f"{CL}/{key}.mp4") else f"{CL}/{key}_00001_.webm"), "-vf", f"scale={W}:{H}:flags=lanczos", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True).stdout
         _c[key] = np.frombuffer(raw, np.uint8).reshape(-1, H, W, 3)
     return _c[key]
 def seg_frame(s, t):
