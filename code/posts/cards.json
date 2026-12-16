@@ -1,0 +1,197 @@
+[
+ {
+  "id": "c01",
+  "type": "verse",
+  "bg": "p1",
+  "when": "2026-12-17T07:30:00",
+  "story": "2026-12-17T19:00:00",
+  "text": "Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. They are new every morning; great is Your faithfulness!",
+  "ref": "Lamentations 3:22-23",
+  "caption": "New mercies this morning. Lamentations 3:22-23 (BSB). What are you thanking God for today?"
+ },
+ {
+  "id": "c02",
+  "type": "list",
+  "bg": "l3",
+  "when": "2026-12-17T12:30:00",
+  "title": "WHEN YOU FEEL...",
+  "lines": [
+   [
+    "Anxious",
+    "Philippians 4:6-7"
+   ],
+   [
+    "Afraid",
+    "Isaiah 41:10"
+   ],
+   [
+    "Alone",
+    "Deuteronomy 31:8"
+   ],
+   [
+    "Tired",
+    "Matthew 11:28"
+   ],
+   [
+    "Guilty",
+    "1 John 1:9"
+   ],
+   [
+    "Brokenhearted",
+    "Psalm 34:18"
+   ],
+   [
+    "Lost",
+    "Luke 19:10"
+   ]
+  ],
+  "caption": "Save this for the day you need it. Every verse is from the BSB. Which one do you need today?"
+ },
+ {
+  "id": "c03",
+  "type": "prayer",
+  "bg": "l5",
+  "when": "2026-12-17T21:30:00",
+  "title": "A PRAYER BEFORE YOU SLEEP",
+  "text": "Lord, I give You everything I'm carrying tonight. The worries, the what-ifs, the things I can't fix. Guard my heart and my mind with Your peace, and let me rest in You. Amen.",
+  "ref": "Philippians 4:7",
+  "caption": "Pray this with us tonight. Philippians 4:7 (BSB): the peace of God will guard your hearts and your minds in Christ Jesus. What are you handing to God tonight?"
+ },
+ {
+  "id": "c04",
+  "type": "verse",
+  "bg": "p5",
+  "when": "2026-12-18T07:30:00",
+  "story": "2026-12-18T19:00:00",
+  "text": "Have I not commanded you to be strong and courageous? Do not be afraid; do not be discouraged, for the LORD your God is with you wherever you go.",
+  "ref": "Joshua 1:9",
+  "caption": "Wherever you're walking into today, He's already there. Joshua 1:9 (BSB). Who needs this before work today?"
+ },
+ {
+  "id": "c05",
+  "type": "list",
+  "bg": "l2",
+  "when": "2026-12-18T12:30:00",
+  "title": "THE 7 \"I AM\" STATEMENTS OF JESUS",
+  "lines": [
+   [
+    "I am the bread of life",
+    "John 6:35"
+   ],
+   [
+    "I am the light of the world",
+    "John 8:12"
+   ],
+   [
+    "I am the gate",
+    "John 10:9"
+   ],
+   [
+    "I am the good shepherd",
+    "John 10:11"
+   ],
+   [
+    "I am the resurrection and the life",
+    "John 11:25"
+   ],
+   [
+    "I am the way and the truth and the life",
+    "John 14:6"
+   ],
+   [
+    "I am the vine",
+    "John 15:5"
+   ]
+  ],
+  "caption": "Seven times in John's Gospel, Jesus said who He is. Every line is word for word from the BSB. Which one means the most to you?"
+ },
+ {
+  "id": "c06",
+  "type": "question",
+  "bg": "p2",
+  "when": "2026-12-18T21:30:00",
+  "text": "What verse carried you through 2026?",
+  "caption": "Share the verse that got you through this year. Someone scrolling tonight might need it."
+ },
+ {
+  "id": "c07",
+  "type": "verse",
+  "bg": "p3",
+  "when": "2026-12-19T07:30:00",
+  "story": "2026-12-19T19:00:00",
+  "text": "The LORD is my shepherd; I shall not want.",
+  "ref": "Psalm 23:1",
+  "caption": "Eight words that have carried people for 3,000 years. Psalm 23:1 (BSB). Who taught you Psalm 23?"
+ },
+ {
+  "id": "c08",
+  "type": "list",
+  "bg": "l1",
+  "when": "2026-12-19T12:30:00",
+  "title": "JESUS IS MY...",
+  "lines": [
+   [
+    "Savior",
+    "Luke 2:11"
+   ],
+   [
+    "King",
+    "Revelation 19:16"
+   ],
+   [
+    "Shepherd",
+    "John 10:11"
+   ],
+   [
+    "Friend",
+    "John 15:15"
+   ],
+   [
+    "Light",
+    "John 8:12"
+   ],
+   [
+    "Peace",
+    "John 14:27"
+   ]
+  ],
+  "caption": "Who is Jesus to you? Every line has its verse (BSB). Which one would you add?"
+ },
+ {
+  "id": "c09",
+  "type": "prayer",
+  "bg": "p6",
+  "when": "2026-12-19T21:30:00",
+  "title": "A PRAYER FOR WHEN YOU'RE TIRED",
+  "text": "Jesus, You said, “Come to Me, all you who are weary and burdened, and I will give you rest.” I'm coming. I'm tired. Carry what I can't. Amen.",
+  "ref": "Matthew 11:28",
+  "caption": "For anyone running on empty this week. Matthew 11:28 (BSB). How can we pray for you?"
+ },
+ {
+  "id": "c10",
+  "type": "verse",
+  "bg": "l4",
+  "when": "2026-12-20T07:30:00",
+  "story": "2026-12-20T19:00:00",
+  "text": "For God so loved the world that He gave His one and only Son, that everyone who believes in Him shall not perish but have eternal life.",
+  "ref": "John 3:16",
+  "caption": "The whole Christmas story in one verse. John 3:16 (BSB). When did you first hear it?"
+ },
+ {
+  "id": "c11",
+  "type": "question",
+  "bg": "p1",
+  "when": "2026-12-20T12:30:00",
+  "text": "In one word: what did God teach you this year?",
+  "caption": "One word. That's all. We'll read every one."
+ },
+ {
+  "id": "c12",
+  "type": "verse",
+  "bg": "l6",
+  "when": "2026-12-20T21:30:00",
+  "text": "And we know that God works all things together for the good of those who love Him, who are called according to His purpose.",
+  "ref": "Romans 8:28",
+  "caption": "Not all things are good. But He works all things together for good. Romans 8:28 (BSB). Where have you seen that in your life?"
+ }
+]
