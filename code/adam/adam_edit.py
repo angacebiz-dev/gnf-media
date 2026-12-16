@@ -90,5 +90,5 @@ mus = f"{DIR}/music.wav"
 subprocess.run(["python3", "car/hope_music.py", mus, f"{dur + 0.5:.2f}", "7"], check=True, capture_output=True)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-i", f"{DIR}/voice.wav", "-i", mus, "-filter_complex",
                 f"[1:a]apad=whole_dur={dur:.2f}[v];[2:a]volume=-22dB,afade=t=out:st={dur-3:.2f}:d=3[m];[v][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]",
-                "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{dur:.2f}", "-movflags", "+faststart", OUT], check=True)
+                "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-maxrate", "2000k", "-bufsize", "4000k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-t", f"{dur:.2f}", "-movflags", "+faststart", OUT], check=True)
 print("OK", OUT, round(dur, 1), "s", len(segs), "segments", len(caps), "captions")
