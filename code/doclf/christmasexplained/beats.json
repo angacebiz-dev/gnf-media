@@ -1,0 +1,1941 @@
+[
+ {
+  "sec": "Opening",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "franat",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 0.0,
+  "end": 2.08,
+  "text": "Who is actually in the Christmas story?"
+ },
+ {
+  "sec": "Opening",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "franat",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 2.58,
+  "end": 6.148,
+  "text": "Most of us could name Mary, Joseph, and a few shepherds."
+ },
+ {
+  "sec": "Opening",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "remnight",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 6.648,
+  "end": 10.343,
+  "text": "But the Bible's account has more people than any manger scene."
+ },
+ {
+  "sec": "Opening",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "remnight",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 10.843,
+  "end": 16.604,
+  "text": "A priest who couldn't speak. A man who almost walked away. An old widow in the temple."
+ },
+ {
+  "sec": "Opening",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "remnight",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 17.104,
+  "end": 19.445,
+  "text": "And a king who was afraid of a baby."
+ },
+ {
+  "sec": "Opening",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "franat",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 19.945,
+  "end": 26.287,
+  "text": "Tonight, we meet all of them, one by one, in the order the Gospels of Luke and Matthew tell it."
+ },
+ {
+  "sec": "Opening",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "franat",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 26.787,
+  "end": 30.398,
+  "text": "And we'll be honest about what the text says, and what it doesn't."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "zachivory",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 31.698,
+  "end": 40.064,
+  "text": "The Christmas story doesn't start in Bethlehem. It starts in the temple in Jerusalem, with an old priest named Zechariah."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": "Luke 1:5",
+  "kind": "verse",
+  "img": {
+   "key": "zachivory",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 40.814,
+  "end": 45.506,
+  "text": "In the time of Herod king of Judea there was a priest named Zechariah..."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "zachivory",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 46.356,
+  "end": 53.051,
+  "text": "He and his wife Elizabeth had done everything right. Luke says they walked blamelessly before God."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": "Luke 1:7",
+  "kind": "verse",
+  "img": {
+   "key": "zachivory",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 53.801,
+  "end": 59.902,
+  "text": "But they had no children, because Elizabeth was barren, and they were both well along in years."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "fabritius",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "ring": [
+    0.7,
+    0.43
+   ],
+   "new": true
+  },
+  "t": 60.752,
+  "end": 67.148,
+  "text": "One day Zechariah was chosen by lot to go into the temple of the Lord and burn incense."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "fabritius",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 67.648,
+  "end": 70.454,
+  "text": "And standing by the altar, there was an angel."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": "Luke 1:13",
+  "kind": "verse",
+  "img": {
+   "key": "fabritius",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 71.204,
+  "end": 75.468,
+  "text": "Do not be afraid, Zechariah, because your prayer has been heard."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "fabritius",
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 76.318,
+  "end": 80.546,
+  "text": "Your wife will have a son, the angel said. You will name him John."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "fabritius",
+   "focus": [
+    0.7,
+    0.55
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 81.046,
+  "end": 87.111,
+  "text": "And Zechariah asked a very human question. How can I be sure of this? I'm an old man."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "fabritius",
+   "focus": [
+    0.7,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 87.611,
+  "end": 94.621,
+  "text": "The angel answered that his name was Gabriel, and that Zechariah would be silent until it all came true."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "fabritius",
+   "focus": [
+    0.7,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 95.121,
+  "end": 98.887,
+  "text": "So the priest walked out of the temple unable to say a word."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "flandes",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "ring": [
+    0.15,
+    0.77
+   ],
+   "new": true
+  },
+  "t": 99.387,
+  "end": 104.702,
+  "text": "Months later, the baby was born. The relatives wanted to name him after his father."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "flandes",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 105.202,
+  "end": 107.967,
+  "text": "Elizabeth said no. He shall be called John."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "flandes",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 108.467,
+  "end": 113.299,
+  "text": "So they turned to Zechariah. He asked for a tablet and wrote four words."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": "Luke 1:63",
+  "kind": "verse",
+  "img": {
+   "key": "flandes",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 114.049,
+  "end": 115.454,
+  "text": "His name is John."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "flandes",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 116.304,
+  "end": 118.791,
+  "text": "And in that moment, his voice came back."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": "Luke 1:64",
+  "kind": "verse",
+  "img": {
+   "key": "flandes",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 119.541,
+  "end": 126.76,
+  "text": "Immediately Zechariah's mouth was opened and his tongue was released, and he began to speak, praising God."
+ },
+ {
+  "sec": "1. Zechariah and Elizabeth",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "flandes",
+   "focus": [
+    0.45,
+    0.7
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 127.61,
+  "end": 134.31,
+  "text": "Before there was a manger, there was a waiting couple who had almost given up. That's where Christmas begins."
+ },
+ {
+  "sec": "2. Mary",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "hey",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 135.61,
+  "end": 144.14,
+  "text": "Six months after Gabriel spoke to Zechariah, he was sent again. This time to a small town in Galilee called Nazareth."
+ },
+ {
+  "sec": "2. Mary",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "hey",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 144.64,
+  "end": 149.429,
+  "text": "To a young woman named Mary, who was pledged to marry a man named Joseph."
+ },
+ {
+  "sec": "2. Mary",
+  "ref": "Luke 1:30",
+  "kind": "verse",
+  "img": {
+   "key": "hey",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 150.179,
+  "end": 153.985,
+  "text": "Do not be afraid, Mary, for you have found favor with God."
+ },
+ {
+  "sec": "2. Mary",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "hey",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 154.835,
+  "end": 158.903,
+  "text": "You will have a son, Gabriel told her, and you will name Him Jesus."
+ },
+ {
+  "sec": "2. Mary",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "hey",
+   "focus": [
+    0.75,
+    0.7
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 159.403,
+  "end": 163.776,
+  "text": "Mary asked a question too. How can this be, since I am a virgin?"
+ },
+ {
+  "sec": "2. Mary",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "hey",
+   "focus": [
+    0.75,
+    0.7
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 164.276,
+  "end": 175.825,
+  "text": "Gabriel's answer was that the Holy Spirit would come upon her. And he gave her a sign: her relative Elizabeth, the one everyone called barren, was already six months pregnant."
+ },
+ {
+  "sec": "2. Mary",
+  "ref": "Luke 1:37",
+  "kind": "verse",
+  "img": {
+   "key": "hey",
+   "focus": [
+    0.75,
+    0.7
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 176.575,
+  "end": 178.851,
+  "text": "For no word from God will ever fail."
+ },
+ {
+  "sec": "2. Mary",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "hitchcock",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 179.701,
+  "end": 185.997,
+  "text": "Notice the difference. Zechariah asked for proof. Mary asked how. And then she said yes."
+ },
+ {
+  "sec": "2. Mary",
+  "ref": "Luke 1:38",
+  "kind": "verse",
+  "img": {
+   "key": "hitchcock",
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 186.747,
+  "end": 191.853,
+  "text": "I am the Lord's servant, Mary answered. May it happen to me according to your word."
+ },
+ {
+  "sec": "2. Mary",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "visitpaint",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 192.703,
+  "end": 197.335,
+  "text": "Then Mary hurried into the hill country of Judah, to Elizabeth's house."
+ },
+ {
+  "sec": "2. Mary",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "visitpaint",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 197.835,
+  "end": 202.356,
+  "text": "When Elizabeth heard Mary's greeting, Luke says the baby leaped inside her."
+ },
+ {
+  "sec": "2. Mary",
+  "ref": "Luke 1:42",
+  "kind": "verse",
+  "img": {
+   "key": "visitpaint",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 203.106,
+  "end": 206.848,
+  "text": "Blessed are you among women, and blessed is the fruit of your womb!"
+ },
+ {
+  "sec": "2. Mary",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "durervisit",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 207.698,
+  "end": 217.263,
+  "text": "Mary stayed with Elizabeth for about three months. Two women, one too old and one very young, both carrying a promise nobody else could see yet."
+ },
+ {
+  "sec": "3. Joseph",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "josdream",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "ring": [
+    0.7,
+    0.6
+   ],
+   "new": true
+  },
+  "t": 218.563,
+  "end": 223.205,
+  "text": "Matthew tells the story from Joseph's side. And it starts with heartbreak."
+ },
+ {
+  "sec": "3. Joseph",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "josdream",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 223.705,
+  "end": 227.751,
+  "text": "Mary was found to be with child, and Joseph knew it wasn't his."
+ },
+ {
+  "sec": "3. Joseph",
+  "ref": "Matthew 1:19",
+  "kind": "verse",
+  "img": {
+   "key": "josdream",
+   "focus": [
+    0.6,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 228.501,
+  "end": 237.187,
+  "text": "Because Joseph her husband was a righteous man and was unwilling to disgrace her publicly, he resolved to divorce her quietly."
+ },
+ {
+  "sec": "3. Joseph",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "josdream",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 238.037,
+  "end": 243.264,
+  "text": "He had already decided. Then, Matthew says, an angel came to him in a dream."
+ },
+ {
+  "sec": "3. Joseph",
+  "ref": "Matthew 1:20",
+  "kind": "verse",
+  "img": {
+   "key": "josdream",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 244.014,
+  "end": 248.883,
+  "text": "Joseph, son of David, do not be afraid to embrace Mary as your wife..."
+ },
+ {
+  "sec": "3. Joseph",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "josdream",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 249.733,
+  "end": 252.979,
+  "text": "Matthew connects it to a promise from the prophet Isaiah."
+ },
+ {
+  "sec": "3. Joseph",
+  "ref": "Matthew 1:23",
+  "kind": "verse",
+  "img": {
+   "key": "josdream",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 253.729,
+  "end": 260.049,
+  "text": "Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel..."
+ },
+ {
+  "sec": "3. Joseph",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "josdream",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 260.899,
+  "end": 262.894,
+  "text": "Immanuel means God with us."
+ },
+ {
+  "sec": "3. Joseph",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "josdream",
+   "focus": [
+    0.6,
+    0.75
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 263.394,
+  "end": 270.836,
+  "text": "Here is a detail that's easy to miss. In all four Gospels, Joseph never speaks a single recorded word."
+ },
+ {
+  "sec": "3. Joseph",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "josdream",
+   "focus": [
+    0.6,
+    0.75
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 271.336,
+  "end": 272.91,
+  "text": "We only see what he does."
+ },
+ {
+  "sec": "3. Joseph",
+  "ref": "Matthew 1:24",
+  "kind": "verse",
+  "img": {
+   "key": "josdream",
+   "focus": [
+    0.6,
+    0.75
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 273.66,
+  "end": 280.56,
+  "text": "When Joseph woke up, he did as the angel of the Lord had commanded him and embraced Mary as his wife."
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "mtravel",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 282.21,
+  "end": 288.126,
+  "text": "So why was Jesus born in Bethlehem, and not in Nazareth where Mary and Joseph lived?"
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "mtravel",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 288.626,
+  "end": 296.389,
+  "text": "Luke says the Roman emperor, Caesar Augustus, ordered a census, and everyone went to his own town to register."
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "mtravel",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 296.889,
+  "end": 302.121,
+  "text": "Joseph was from the line of King David, so he went to David's town. Bethlehem."
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "roberts",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 302.621,
+  "end": 306.84,
+  "text": "Centuries earlier, the prophet Micah had named that same little town."
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": "Micah 5:2",
+  "kind": "verse",
+  "img": {
+   "key": "roberts",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 307.59,
+  "end": 316.474,
+  "text": "But you, Bethlehem Ephrathah, who are small among the clans of Judah, out of you will come forth for Me One to be ruler over Israel..."
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "frith",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 317.324,
+  "end": 323.681,
+  "text": "This is Bethlehem in an 1857 photograph, still a small hill town."
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "remnight",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 324.181,
+  "end": 327.227,
+  "text": "And then Luke gives the birth in one quiet sentence."
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": "Luke 2:7",
+  "kind": "verse",
+  "img": {
+   "key": "remnight",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 327.977,
+  "end": 334.176,
+  "text": "She wrapped Him in swaddling cloths and laid Him in a manger, because there was no room for them in the inn."
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "remnight",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 335.026,
+  "end": 337.727,
+  "text": "A manger is a feeding trough for animals."
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "durernat",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 338.227,
+  "end": 347.722,
+  "text": "Now, the word translated inn is the Greek word kataluma. Luke uses the same word later for the guest room where Jesus eats the Last Supper."
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "durernat",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 348.222,
+  "end": 360.248,
+  "text": "So many scholars read Luke 2:7 this way. The family's guest room was full, so the baby was laid where the animals were fed, maybe in the lower part of a family house."
+ },
+ {
+  "sec": "4. Bethlehem and the Manger",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "durernat",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 360.748,
+  "end": 370.467,
+  "text": "That's an interpretation, not something the text spells out. But either way, the point is the same. The Son of God's first bed was a feeding trough."
+ },
+ {
+  "sec": "5. The Shepherds",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "bassano",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 371.767,
+  "end": 379.558,
+  "text": "The first people to hear the news were not priests or kings. They were shepherds, working the night shift outside Bethlehem."
+ },
+ {
+  "sec": "5. The Shepherds",
+  "ref": "Luke 2:9",
+  "kind": "verse",
+  "img": {
+   "key": "remshep",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "ring": [
+    0.24,
+    0.18
+   ],
+   "new": true
+  },
+  "t": 380.308,
+  "end": 387.903,
+  "text": "Just then an angel of the Lord stood before them, and the glory of the Lord shone around them, and they were terrified."
+ },
+ {
+  "sec": "5. The Shepherds",
+  "ref": "Luke 2:10",
+  "kind": "verse",
+  "img": {
+   "key": "remshep",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 389.003,
+  "end": 397.525,
+  "text": "But the angel said to them, Do not be afraid! For behold, I bring you good news of great joy that will be for all the people:"
+ },
+ {
+  "sec": "5. The Shepherds",
+  "ref": "Luke 2:11",
+  "kind": "verse",
+  "img": {
+   "key": "remshep",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 398.625,
+  "end": 403.952,
+  "text": "Today in the city of David a Savior has been born to you. He is Christ the Lord!"
+ },
+ {
+  "sec": "5. The Shepherds",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "remshep",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 404.802,
+  "end": 410.375,
+  "text": "And the sign they were given was strange. Not a palace. A baby lying in a manger."
+ },
+ {
+  "sec": "5. The Shepherds",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "remshep",
+   "focus": [
+    0.55,
+    0.6
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 410.875,
+  "end": 413.674,
+  "text": "Then the sky filled with angels praising God."
+ },
+ {
+  "sec": "5. The Shepherds",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "remnight",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 414.174,
+  "end": 419.979,
+  "text": "So they hurried off, and found Mary and Joseph, and the baby, just as they had been told."
+ },
+ {
+  "sec": "5. The Shepherds",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "remnight",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 420.479,
+  "end": 426.6,
+  "text": "The shepherds told everyone what they had seen. And then Luke gives us one more line about Mary."
+ },
+ {
+  "sec": "5. The Shepherds",
+  "ref": "Luke 2:19",
+  "kind": "verse",
+  "img": {
+   "key": "remnight",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 427.35,
+  "end": 431.4,
+  "text": "But Mary treasured up all these things and pondered them in her heart."
+ },
+ {
+  "sec": "6. Simeon and Anna",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "rempres",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 433.05,
+  "end": 441.509,
+  "text": "When the days of purification under the Law of Moses were complete, Mary and Joseph carried the baby to the temple in Jerusalem."
+ },
+ {
+  "sec": "6. Simeon and Anna",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "rempres",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 442.009,
+  "end": 445.309,
+  "text": "And there they met two people who had been waiting a long time."
+ },
+ {
+  "sec": "6. Simeon and Anna",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "msimeon",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "ring": [
+    0.13,
+    0.5
+   ],
+   "new": true
+  },
+  "t": 445.809,
+  "end": 453.382,
+  "text": "The first was Simeon. Luke says the Holy Spirit had told him he would not die before he had seen the Lord's Christ."
+ },
+ {
+  "sec": "6. Simeon and Anna",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "msimeon",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 453.882,
+  "end": 462.792,
+  "text": "Paintings almost always show Simeon as a very old man. Interesting detail: the text never actually gives his age."
+ },
+ {
+  "sec": "6. Simeon and Anna",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "msimeon",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 463.292,
+  "end": 466.028,
+  "text": "Simeon took the baby in his arms and prayed."
+ },
+ {
+  "sec": "6. Simeon and Anna",
+  "ref": "Luke 2:29-30",
+  "kind": "verse",
+  "img": {
+   "key": "msimeon",
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 466.778,
+  "end": 474.456,
+  "text": "Sovereign Lord, as You have promised, You now dismiss Your servant in peace. For my eyes have seen Your salvation..."
+ },
+ {
+  "sec": "6. Simeon and Anna",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "durerpres",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 475.306,
+  "end": 484.795,
+  "text": "Then came Anna, a prophetess. The text says she was a widow to the age of eighty-four, and that she never left the temple, worshiping night and day."
+ },
+ {
+  "sec": "6. Simeon and Anna",
+  "ref": "Luke 2:38",
+  "kind": "verse",
+  "img": {
+   "key": "durerpres",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 485.545,
+  "end": 493.505,
+  "text": "Coming forward at that moment, she gave thanks to God and spoke about the Child to all who were waiting for the redemption of Jerusalem."
+ },
+ {
+  "sec": "6. Simeon and Anna",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "rempres",
+   "focus": [
+    0.55,
+    0.65
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 494.355,
+  "end": 500.564,
+  "text": "If you have been waiting on God for a long time, Simeon and Anna are in the Christmas story for you."
+ },
+ {
+  "sec": "7. The Magi",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "vdvstar2",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "ring": [
+    0.82,
+    0.32
+   ],
+   "new": true
+  },
+  "t": 501.864,
+  "end": 509.447,
+  "text": "Now we switch to Matthew. Some time after Jesus was born, visitors arrived in Jerusalem from the east."
+ },
+ {
+  "sec": "7. The Magi",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "vdvstar2",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 509.947,
+  "end": 520.719,
+  "text": "Matthew calls them Magi. Historians usually describe the Magi as a learned, priestly class from Persia or Babylon, known for studying the stars."
+ },
+ {
+  "sec": "7. The Magi",
+  "ref": "Matthew 2:2",
+  "kind": "verse",
+  "img": {
+   "key": "vdvstar2",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 521.469,
+  "end": 527.968,
+  "text": "Where is the One who has been born King of the Jews? We saw His star in the east and have come to worship Him."
+ },
+ {
+  "sec": "7. The Magi",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "vdvstar2",
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 528.818,
+  "end": 539.846,
+  "text": "What was the star? People have proposed a comet, a meeting of planets, or a light God simply placed in the sky. Matthew doesn't say, and nobody can prove it."
+ },
+ {
+  "sec": "7. The Magi",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "schmagi",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 540.346,
+  "end": 544.092,
+  "text": "And how many wise men were there? Matthew never gives a number."
+ },
+ {
+  "sec": "7. The Magi",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "schmagi",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 544.592,
+  "end": 556.002,
+  "text": "He lists three gifts, gold, frankincense, and myrrh. That's probably where the tradition of three came from. Their famous names came from church tradition, centuries later."
+ },
+ {
+  "sec": "7. The Magi",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "botticini",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 556.502,
+  "end": 558.331,
+  "text": "And notice where they found Him."
+ },
+ {
+  "sec": "7. The Magi",
+  "ref": "Matthew 2:11",
+  "kind": "verse",
+  "img": {
+   "key": "botticini",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 559.081,
+  "end": 565.207,
+  "text": "On coming to the house, they saw the Child with His mother Mary, and they fell down and worshiped Him."
+ },
+ {
+  "sec": "7. The Magi",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "botticini",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 566.057,
+  "end": 574.223,
+  "text": "A house, not a stable. That's one reason many readers think the Magi came months after the birth, not on the same night."
+ },
+ {
+  "sec": "8. Herod",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "vdvstar2",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 575.523,
+  "end": 580.685,
+  "text": "And then there's the man in the story nobody puts in the nativity set. King Herod."
+ },
+ {
+  "sec": "8. Herod",
+  "ref": "Matthew 2:3",
+  "kind": "verse",
+  "img": {
+   "key": "vdvstar2",
+   "focus": [
+    0.35,
+    0.6
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 581.435,
+  "end": 586.095,
+  "text": "When King Herod heard this, he was disturbed, and all Jerusalem with him."
+ },
+ {
+  "sec": "8. Herod",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "schflight",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 586.945,
+  "end": 603.34,
+  "text": "Herod was king of Judea under Rome. Historians remember him as a great builder, and as a ruler so afraid of losing his throne that, according to the ancient historian Josephus, he had his own wife and several of his own sons killed."
+ },
+ {
+  "sec": "8. Herod",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "schflight",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 603.84,
+  "end": 609.197,
+  "text": "So when foreigners asked where the newborn King of the Jews was, Herod saw a rival."
+ },
+ {
+  "sec": "8. Herod",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "schflight",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 609.697,
+  "end": 617.871,
+  "text": "He told the Magi to report back, so that he too could go and worship. But they were warned in a dream not to return to him."
+ },
+ {
+  "sec": "8. Herod",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "durerflight",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 618.371,
+  "end": 622.399,
+  "text": "Then an angel came to Joseph in a dream, for the second time."
+ },
+ {
+  "sec": "8. Herod",
+  "ref": "Matthew 2:13",
+  "kind": "verse",
+  "img": {
+   "key": "durerflight",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 623.149,
+  "end": 627.461,
+  "text": "Get up! he said. Take the Child and His mother and flee to Egypt..."
+ },
+ {
+  "sec": "8. Herod",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "durerflight",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 628.311,
+  "end": 634.302,
+  "text": "And Joseph, once again, didn't argue. He got up that night and took his family to Egypt."
+ },
+ {
+  "sec": "8. Herod",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "diepenbeeck",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 634.802,
+  "end": 647.298,
+  "text": "Matthew records that Herod, in his rage, ordered the boys of Bethlehem two years old and under put to death. It is the darkest line in the Christmas story, and Matthew doesn't look away from it."
+ },
+ {
+  "sec": "8. Herod",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "diepenbeeck",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 647.798,
+  "end": 658.335,
+  "text": "The first Christmas was not all candles and carols. Jesus came into a world with real danger and real grief, and His family lived as refugees."
+ },
+ {
+  "sec": "8. Herod",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "diepenbeeck",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 658.835,
+  "end": 663.005,
+  "text": "Only after Herod died did they return, and settle in Nazareth."
+ },
+ {
+  "sec": "9. What the Story Doesn't Say",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "durernat",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 664.305,
+  "end": 667.285,
+  "text": "So, let's sort what's in the text from what came later."
+ },
+ {
+  "sec": "9. What the Story Doesn't Say",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "durernat",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 667.785,
+  "end": 677.972,
+  "text": "The innkeeper? Not in the Bible. The donkey Mary rides? Not mentioned. The ox and the donkey at the manger? Those came later, from tradition and art."
+ },
+ {
+  "sec": "9. What the Story Doesn't Say",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "durernat",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 678.472,
+  "end": 682.917,
+  "text": "Three kings? Matthew says Magi, not kings, and gives no number."
+ },
+ {
+  "sec": "9. What the Story Doesn't Say",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "durernat",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 683.417,
+  "end": 686.873,
+  "text": "And December twenty-fifth? The Bible never gives a date."
+ },
+ {
+  "sec": "9. What the Story Doesn't Say",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "hitchcock",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 687.373,
+  "end": 690.934,
+  "text": "Where did the date come from, then? There are two main theories."
+ },
+ {
+  "sec": "9. What the Story Doesn't Say",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "hitchcock",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 691.434,
+  "end": 700.36,
+  "text": "One says early Christians calculated it, reasoning that Jesus was conceived in March, so He would have been born nine months later."
+ },
+ {
+  "sec": "9. What the Story Doesn't Say",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "hitchcock",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 700.86,
+  "end": 708.178,
+  "text": "The other says the church chose a date near the Roman winter festivals. Scholars still debate which came first."
+ },
+ {
+  "sec": "9. What the Story Doesn't Say",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "hitchcock",
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 708.678,
+  "end": 716.122,
+  "text": "None of that changes the heart of the story. Because the most important line isn't about a date. It's about a name."
+ },
+ {
+  "sec": "Close",
+  "ref": "Matthew 1:23",
+  "kind": "verse",
+  "img": {
+   "key": "franat",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": true
+  },
+  "t": 717.672,
+  "end": 719.568,
+  "text": "...they will call Him Immanuel..."
+ },
+ {
+  "sec": "Close",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "franat",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 720.418,
+  "end": 722.295,
+  "text": "Immanuel. God with us."
+ },
+ {
+  "sec": "Close",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "franat",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 722.795,
+  "end": 730.269,
+  "text": "Every person in this story was waiting, or afraid, or about to give up. And God came close to all of them."
+ },
+ {
+  "sec": "Close",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "franat",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 730.769,
+  "end": 735.147,
+  "text": "If this is a hard Christmas for you, you're in good company in this story."
+ },
+ {
+  "sec": "Close",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "franat",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 735.647,
+  "end": 740.835,
+  "text": "Which person in the Christmas story do you relate to most? Tell us in the comments."
+ },
+ {
+  "sec": "Close",
+  "ref": null,
+  "kind": "line",
+  "img": {
+   "key": "franat",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "ring": null,
+   "new": false
+  },
+  "t": 741.335,
+  "end": 748.785,
+  "text": "And subscribe. We tell the Bible stories you heard as a kid, for adults. Which story should we explain next?"
+ }
+]

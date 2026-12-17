@@ -1,0 +1,3 @@
+[{"out":"xm/thumb_A.jpg","img":"xm/p/franat.jpg","crop":[0,560,1210,1241],"shade":"top","lines":["WHO WAS","REALLY *THERE?"],"size":124},
+{"out":"xm/thumb_B.jpg","img":"xm/p/msimeon.jpg","crop":[0,600,1866,1650],"shade":"top","ring":[262,318,78,92],"lines":["HOW OLD WAS","*SIMEON?"],"size":120},
+{"out":"xm/thumb_C.jpg","img":"xm/p/vdvstar2.jpg","crop":[300,100,1209,611],"sepia":true,"shade":"left","ring":[974,578,82,82],"lines":["WHY WAS","HEROD","*AFRAID?"],"size":118}]
