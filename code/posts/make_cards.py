@@ -1,5 +1,5 @@
 """GNF Facebook/Instagram image posts. python3 make_cards.py cards.json bgdir outdir
-bg keys: pN -> <bgdir>/pN_00001_.png ; lN -> listicle stills gnf_list/lN_00001_.png
+bg keys: pN/qN -> <bgdir>/pN_00001_.png ; lN -> listicle stills gnf_list/lN_00001_.png
 Writes <id>.jpg (1080x1350) and, if "story" set, <id>_story.jpg (1080x1920)."""
 import sys, json, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
@@ -14,17 +14,17 @@ cards, BGD, OUT = json.load(open(sys.argv[1])), sys.argv[2], sys.argv[3]
 os.makedirs(OUT, exist_ok=True)
 LIST = "/mnt/user-data/uploads/CGNF/ComfyUI_windows_portable/ComfyUI/output/gnf_list/"
 
-def bg(key, W, H):
-    p = (BGD + f"/{key}_00001_.png") if key.startswith("p") else (LIST + f"{key}_00001_.png")
+def bg(key, W, H, cy=0.5):
+    p = (BGD + f"/{key}_00001_.png") if key[0] in "pq" else (LIST + f"{key}_00001_.png")
     im = Image.open(p).convert("RGB"); r = max(W / im.width, H / im.height)
     im = im.resize((int(im.width * r + 1), int(im.height * r + 1)), Image.LANCZOS)
-    x, y = (im.width - W) // 2, (im.height - H) // 2
+    x, y = (im.width - W) // 2, int((im.height - H) * cy)
     im = im.crop((x, y, x + W, y + H))
     return ImageEnhance.Color(im).enhance(1.1)
 
 def wrap(d, text, font, maxw):
     out, cur = [], ""
-    for w in text.split():
+    for w in text.split(" "):  # a non-breaking space keeps words together
         t = (cur + " " + w).strip()
         if d.textlength(t, font=font) <= maxw: cur = t
         else: out.append(cur); cur = w
@@ -42,10 +42,10 @@ def darken(im, a):
 
 def brand(im, W, H):
     d = ImageDraw.Draw(im); f = F(700, 26)
-    d.text((W / 2, H - 70), "GOD NO FILTER  ·  Scripture: BSB", font=f, fill=(255, 255, 255, 200), anchor="mm")
+    d.text((W / 2, H - (260 if H > 1500 else 70)), "GOD NO FILTER  ·  Scripture: BSB", font=f, fill=(255, 255, 255, 200), anchor="mm")
 
 def card(c, W, H):
-    im = darken(bg(c["bg"], W, H), 0.52); d = ImageDraw.Draw(im); M0 = 90; mw = W - 2 * M0
+    im = darken(bg(c["bg"], W, H, c.get("cy", 0.5)), c.get("dark", 0.52)); d = ImageDraw.Draw(im); M0 = 90; mw = W - 2 * M0
     if c["type"] == "verse":
         size = 88 if len(c["text"]) < 80 else 70
         while True:
