@@ -83,7 +83,7 @@ for i, m in enumerate(IMGS):
         SHOTS.append(S(k, (fx, fy), (fx + dx, fy - 0.01), z, z + (0.14 if j % 2 == 0 else -0.12), dim=dim))
 DONE = set()
 for i, m in enumerate(IMGS):   # label each image the first time it carries a beat after the title card (beats 0-1)
-    if i > 1 and m["key"] not in DONE and m["key"] in CONF["labels"]: LABELS[i] = tuple(CONF["labels"][m["key"]]); DONE.add(m["key"])
+    if i > 1 and BEATS[i]["kind"] != "verse" and m["key"] not in DONE and m["key"] in CONF["labels"]: LABELS[i] = tuple(CONF["labels"][m["key"]]); DONE.add(m["key"])
 STARTS = [max(0, bt(i) - 0.25) for i in range(len(BEATS))]
 
 
@@ -184,7 +184,7 @@ def chapter(d, t, i):
 
 def hook_text(d, t):
     if t > be(1) + 0.2: return
-    a = clamp((be(1) + 0.2 - t) / 0.4) * clamp(t / 0.6)
+    a = clamp((be(1) + 0.2 - t) / 0.4)
     def ct(y, s, f, col, sw):
         while d.textlength(s, font=f) > 1000 and f.size > 30: f = F(f.path, f.size - 4)
         w = d.textlength(s, font=f); d.text(((W - w) / 2, y), s, font=f, fill=col + (int(255 * a),), stroke_width=sw, stroke_fill=(0, 0, 0, int(255 * a)))
@@ -213,7 +213,6 @@ def frame(t):
     idx = max(i for i, s in enumerate(STARTS) if s <= t) if t >= STARTS[0] else 0
     img = render_shot(idx, t); a = STARTS[idx]
     if idx > 0 and t - a < 0.4: img = render_shot(idx - 1, a - 0.001) * (1 - (t - a) / 0.4) + img * ((t - a) / 0.4)
-    if t < 0.6: img = img * (t / 0.6)
     if t > DUR - 1.2: img = img * clamp((DUR - t) / 1.2)
     img = img * BOTG
     base = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).convert("RGBA")
