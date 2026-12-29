@@ -1,0 +1,5 @@
+[
+{"out":"s7/thumb_A.jpg","img":"im/bibleold.jpg","crop":[0,300,2400,1650],"shade":"left","lines":["START","*HERE"],"size":170},
+{"out":"s7/thumb_B.jpg","img":"im/bibleold.jpg","crop":[0,300,2400,1650],"shade":"left","lines":["DON'T START","*AT PAGE 1"],"size":104},
+{"out":"s7/thumb_C.jpg","img":"im/petrep.jpg","crop":[0,150,2769,1707],"shade":"left","lines":["7 CHAPTERS","*THAT'S IT"],"size":104}
+]

@@ -1,0 +1,5 @@
+[
+{"out":"wb/thumb_A.jpg","img":"im/basket.jpg","crop":[0,40,1060,636],"shade":"left","lines":["IT","WASN'T","*AN APPLE"],"size":128},
+{"out":"wb/thumb_B.jpg","img":"im/basket.jpg","crop":[0,90,1280,810],"pad_left":0,"shade":"bottom","lines":["NOT IN *THE BIBLE"],"size":128},
+{"out":"wb/thumb_C.jpg","img":"im/hjonah.jpg","crop":[900,1150,3250,2471],"shade":"left","lines":["NOT","*A WHALE"],"size":140,"sepia":true}
+]

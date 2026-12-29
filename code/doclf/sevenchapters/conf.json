@@ -1,0 +1,106 @@
+{
+ "hook": [
+  "NEVER FINISHED THE BIBLE?",
+  "START WITH THESE 7",
+  "ONE CHAPTER A DAY, FOR ONE WEEK"
+ ],
+ "next": "A NEW ONE EVERY 3 DAYS",
+ "labels": {
+  "student": [
+   "Student at a Table by Candlelight",
+   "REMBRANDT \u00b7 C. 1642"
+  ],
+  "anna": [
+   "Old Woman Reading",
+   "RIJKSMUSEUM \u00b7 1631"
+  ],
+  "prosw": [
+   "The Prodigal Son",
+   "ALBRECHT DURER \u00b7 C. 1496"
+  ],
+  "prorem": [
+   "Return of the Prodigal Son",
+   "REMBRANDT \u00b7 1636"
+  ],
+  "jairlu": [
+   "Christ Raises Jairus' Daughter",
+   "JAN LUYKEN \u00b7 1712"
+  ],
+  "jair2": [
+   "Christ Raises Jairus' Daughter",
+   "RIJKSMUSEUM \u00b7 C. 1635-38"
+  ],
+  "davleyd": [
+   "David Playing the Harp before Saul",
+   "LUCAS VAN LEYDEN \u00b7 C. 1508"
+  ],
+  "niagara": [
+   "Distant View of Niagara Falls",
+   "THOMAS COLE \u00b7 1830"
+  ],
+  "redsea1": [
+   "Crossing the Red Sea",
+   "RIJKSMUSEUM \u00b7 1629"
+  ],
+  "mount2": [
+   "Landscape with the Sermon on the Mount",
+   "RIJKSMUSEUM \u00b7 1776"
+  ],
+  "poppy": [
+   "Poppy Field (Giverny)",
+   "CLAUDE MONET \u00b7 1890-91"
+  ],
+  "lilpond": [
+   "Water Lily Pond",
+   "CLAUDE MONET \u00b7 1900"
+  ],
+  "bibleold": [
+   "Old Woman Reading",
+   "JAN LIEVENS \u00b7 C. 1624"
+  ],
+  "stormj": [
+   "Christ in the Storm",
+   "HEINRICH JANSEN \u00b7 C. 1650"
+  ],
+  "petden": [
+   "The Denial of Peter",
+   "PETER WTEWAEL \u00b7 C. 1624-28"
+  ],
+  "petrep": [
+   "Saint Peter Repentant",
+   "GEORGES DE LA TOUR \u00b7 1645"
+  ],
+  "draft3": [
+   "The Miraculous Draught of Fishes",
+   "NICCOLO VICENTINO, AFTER RAPHAEL \u00b7 C. 1540-50"
+  ],
+  "turn": [
+   "A Turn in the Road",
+   "ALFRED SISLEY \u00b7 1873"
+  ],
+  "newengland": [
+   "New England Scenery",
+   "THOMAS COLE \u00b7 1839"
+  ],
+  "lark": [
+   "The Song of the Lark",
+   "JULES BRETON \u00b7 1884"
+  ]
+ },
+ "gold": [
+  "ran",
+  "father",
+  "god",
+  "jesus",
+  "david",
+  "peter",
+  "seven",
+  "one",
+  "mercies",
+  "breakfast",
+  "tomorrow",
+  "condemnation",
+  "separation",
+  "love"
+ ]
+}
