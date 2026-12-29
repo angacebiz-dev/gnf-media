@@ -1,0 +1,553 @@
+[
+ {
+  "id": "s_2026-12-29_1000_psalm1438",
+  "vid": "30720834",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Psalm 143:8",
+  "text": "Let me hear Your loving devotion in the morning, for I have put my trust in You...",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "Before the news. Before the to-do list.",
+   "Start with Him."
+  ],
+  "send": "Send this to someone who's having a hard week.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 50,
+  "slot": "2026-12-29T10:00:00"
+ },
+ {
+  "id": "s_2026-12-29_1200_2corin517",
+  "vid": "4644521",
+  "ss": 0,
+  "flip": 0,
+  "ref": "2 Corinthians 5:17",
+  "text": "Therefore if anyone is in Christ, he is a new creation. The old has passed away. Behold, the new has come!",
+  "open": "God knew you needed this verse today.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "You are not your worst year.",
+   "In Him, you get to be new."
+  ],
+  "send": "Send this to someone who thinks it's too late to change.",
+  "close": "If you believe it, type Amen.",
+  "seed": 51,
+  "slot": "2026-12-29T12:00:00"
+ },
+ {
+  "id": "s_2026-12-29_1500_joshua19",
+  "vid": "18979877",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Joshua 1:9",
+  "text": "Have I not commanded you to be strong and courageous? Do not be afraid; do not be discouraged, for the LORD your God is with you wherever you go.",
+  "open": "God knew you needed this verse today.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "Wherever you go.",
+   "That includes where you're headed right now."
+  ],
+  "send": "Send this to someone walking into something scary.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 52,
+  "slot": "2026-12-29T15:00:00"
+ },
+ {
+  "id": "s_2026-12-29_1800_isaiah6022",
+  "vid": "13249112",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Isaiah 60:22",
+  "text": "...I am the LORD; in its time I will accomplish it quickly.",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "In its time.",
+   "If it looks like nothing's moving, God hasn't forgotten you."
+  ],
+  "send": "Send this to someone who's still waiting on God.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 53,
+  "slot": "2026-12-29T18:00:00"
+ },
+ {
+  "id": "s_2026-12-29_2030_psalm48",
+  "vid": "15341118",
+  "ss": 36,
+  "flip": 0,
+  "ref": "Psalm 4:8",
+  "text": "I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "You can put the day down now.",
+   "He's got the night shift."
+  ],
+  "send": "Send this to someone whose mind won't switch off.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 54,
+  "slot": "2026-12-29T20:30:00",
+  "cx": 0.45
+ },
+ {
+  "id": "s_2026-12-30_1000_psalm1032",
+  "vid": "12520339",
+  "ss": 1,
+  "flip": 0,
+  "ref": "Psalm 103:2",
+  "text": "Bless the LORD, O my soul, and do not forget all His kind deeds",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "Think of one thing He brought you through this year.",
+   "Just one."
+  ],
+  "send": "Send this to someone who helped you get here.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 55,
+  "slot": "2026-12-30T10:00:00"
+ },
+ {
+  "id": "s_2026-12-30_1200_hebrew138",
+  "vid": "31901298",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Hebrews 13:8",
+  "text": "Jesus Christ is the same yesterday and today and forever.",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "The year is about to change.",
+   "He isn't."
+  ],
+  "send": "Send this to someone who's nervous about 2027.",
+  "close": "If you believe it, type Amen.",
+  "seed": 56,
+  "slot": "2026-12-30T12:00:00"
+ },
+ {
+  "id": "s_2026-12-30_1500_psalm3418",
+  "vid": "11005883",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Psalm 34:18",
+  "text": "The LORD is near to the brokenhearted; He saves the contrite in spirit.",
+  "open": "God knew you needed this verse today.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "Near.",
+   "Not far off, waiting for you to feel better."
+  ],
+  "send": "Send this to someone who's hurting and hiding it.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 57,
+  "slot": "2026-12-30T15:00:00",
+  "br": -0.12
+ },
+ {
+  "id": "s_2026-12-30_1800_philip46-7",
+  "vid": "3055764",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Philippians 4:6-7",
+  "text": "Be anxious for nothing, but in everything, by prayer and petition, with thanksgiving, present your requests to God. And the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "Tell Him the real thing.",
+   "Not the polished version."
+  ],
+  "send": "Send this to someone who's been anxious lately.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 58,
+  "slot": "2026-12-30T18:00:00"
+ },
+ {
+  "id": "s_2026-12-30_2030_lament322-23",
+  "vid": "15341118",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Lamentations 3:22-23",
+  "text": "Because of the loving devotion of the LORD we are not consumed, for His mercies never fail. They are new every morning; great is Your faithfulness!",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "If this year was heavy, hear that again.",
+   "New every morning."
+  ],
+  "send": "Send this to someone who's ready for this year to be over.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 59,
+  "slot": "2026-12-30T20:30:00",
+  "cx": 0.45
+ },
+ {
+  "id": "s_2026-12-31_1000_1samue712",
+  "vid": "18089050",
+  "ss": 0,
+  "flip": 0,
+  "ref": "1 Samuel 7:12",
+  "text": "...Thus far the LORD has helped us.",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "Last day of the year.",
+   "You made it here, and you didn't do it alone."
+  ],
+  "send": "Send this to someone who made it through a hard year with you.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 60,
+  "slot": "2026-12-31T10:00:00",
+  "br": -0.1
+ },
+ {
+  "id": "s_2026-12-31_1200_psalm9012",
+  "vid": "4644481",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Psalm 90:12",
+  "text": "So teach us to number our days, that we may present a heart of wisdom.",
+  "open": "God knew you needed this verse today.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "Before the countdown tonight, slow down for a second.",
+   "Who do you need to call?"
+  ],
+  "send": "Send this to someone you don't want to lose touch with.",
+  "close": "If you believe it, type Amen.",
+  "seed": 61,
+  "slot": "2026-12-31T12:00:00"
+ },
+ {
+  "id": "s_2026-12-31_1500_isaiah432",
+  "vid": "11005883",
+  "ss": 31,
+  "flip": 0,
+  "ref": "Isaiah 43:2",
+  "text": "When you pass through the waters, I will be with you; and when you go through the rivers, they will not overwhelm you...",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "It doesn't say if. It says when.",
+   "And it says He'll be there."
+  ],
+  "send": "Send this to someone in the middle of it right now.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 62,
+  "slot": "2026-12-31T15:00:00",
+  "br": -0.12
+ },
+ {
+  "id": "s_2026-12-31_1800_isaiah4110",
+  "vid": "15341118",
+  "ss": 18,
+  "flip": 1,
+  "ref": "Isaiah 41:10",
+  "text": "Do not fear, for I am with you; do not be afraid, for I am your God. I will strengthen you; I will surely help you; I will uphold you with My righteous right hand.",
+  "open": "God knew you needed this verse today.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "You don't have to be fearless tonight.",
+   "You just have to know who's with you."
+  ],
+  "send": "Send this to someone who's scared of what's next.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 63,
+  "slot": "2026-12-31T18:00:00",
+  "cx": 0.5
+ },
+ {
+  "id": "s_2026-12-31_2030_psalm3115",
+  "vid": "35064512",
+  "ss": 28,
+  "flip": 0,
+  "ref": "Psalm 31:15",
+  "text": "My times are in Your hands...",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "This year was in His hands.",
+   "So is the next one."
+  ],
+  "send": "Send this to someone before midnight.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 64,
+  "slot": "2026-12-31T20:30:00",
+  "gm": 1.15
+ },
+ {
+  "id": "s_2027-01-01_1000_genesi11",
+  "vid": "30720834",
+  "ss": 0,
+  "flip": 1,
+  "ref": "Genesis 1:1",
+  "text": "In the beginning God created the heavens and the earth.",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "First verse in the Bible. First morning of the year.",
+   "He's still good at beginnings."
+  ],
+  "send": "Send this to the first person you thought of.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 65,
+  "slot": "2027-01-01T10:00:00"
+ },
+ {
+  "id": "s_2027-01-01_1200_deuter318",
+  "vid": "18979877",
+  "ss": 3,
+  "flip": 1,
+  "ref": "Deuteronomy 31:8",
+  "text": "The LORD Himself goes before you; He will be with you. He will never leave you nor forsake you. Do not be afraid or discouraged.",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "You don't know what this year holds.",
+   "He's already there."
+  ],
+  "send": "Send this to someone starting over this year.",
+  "close": "If you believe it, type Amen.",
+  "seed": 66,
+  "slot": "2027-01-01T12:00:00"
+ },
+ {
+  "id": "s_2027-01-01_1500_jeremi2911",
+  "vid": "12520339",
+  "ss": 50,
+  "flip": 0,
+  "ref": "Jeremiah 29:11",
+  "text": "For I know the plans I have for you, declares the LORD, plans to prosper you and not to harm you, to give you a future and a hope.",
+  "open": "God knew you needed this verse today.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "God first said that to people a long way from home.",
+   "Hope was still part of the plan."
+  ],
+  "send": "Send this to someone who can't see the plan yet.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 67,
+  "slot": "2027-01-01T15:00:00"
+ },
+ {
+  "id": "s_2027-01-01_1800_romans828",
+  "vid": "13249112",
+  "ss": 6,
+  "flip": 1,
+  "ref": "Romans 8:28",
+  "text": "And we know that God works all things together for the good of those who love Him, who are called according to His purpose.",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "Not everything that happened was good.",
+   "But He's not finished working."
+  ],
+  "send": "Send this to someone who had a rough year.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 68,
+  "slot": "2027-01-01T18:00:00"
+ },
+ {
+  "id": "s_2027-01-01_2030_exodus3314",
+  "vid": "15341118",
+  "ss": 8,
+  "flip": 1,
+  "ref": "Exodus 33:14",
+  "text": "...My Presence will go with you, and I will give you rest.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "First night of the year.",
+   "You're not starting it alone."
+  ],
+  "send": "Send this to someone who needs rest.",
+  "close": "If you believe it, type Amen.",
+  "seed": 69,
+  "slot": "2027-01-01T20:30:00",
+  "cx": 0.35
+ },
+ {
+  "id": "s_2027-01-02_1000_psalm119105",
+  "vid": "28464401",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Psalm 119:105",
+  "text": "Your word is a lamp to my feet and a light to my path.",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "A lamp doesn't show you the whole road.",
+   "It shows you the next step."
+  ],
+  "send": "Send this to someone who wants to start reading the Bible.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 70,
+  "slot": "2027-01-02T10:00:00"
+ },
+ {
+  "id": "s_2027-01-02_1200_isaiah557",
+  "vid": "4644521",
+  "ss": 31,
+  "flip": 0,
+  "ref": "Isaiah 55:7",
+  "text": "...let him return to the LORD, that He may have compassion, and to our God, for He will freely pardon.",
+  "open": "God knew you needed this verse today.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "Freely.",
+   "Not after you clean yourself up."
+  ],
+  "send": "Send this to someone who thinks they've been gone too long.",
+  "close": "If you believe it, type Amen.",
+  "seed": 71,
+  "slot": "2027-01-02T12:00:00"
+ },
+ {
+  "id": "s_2027-01-02_1500_exodus1414",
+  "vid": "3055764",
+  "ss": 27,
+  "flip": 0,
+  "ref": "Exodus 14:14",
+  "text": "The LORD will fight for you; you need only to be still.",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "You've been fighting so hard.",
+   "You're allowed to be still."
+  ],
+  "send": "Send this to someone who's tired of fighting.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 72,
+  "slot": "2027-01-02T15:00:00"
+ },
+ {
+  "id": "s_2027-01-02_1800_isaiah6022",
+  "vid": "12520339",
+  "ss": 22,
+  "flip": 1,
+  "ref": "Isaiah 60:22",
+  "text": "...I am the LORD; in its time I will accomplish it quickly.",
+  "open": "God knew you needed this verse today.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "Slow is not the same as no.",
+   "He knows what time it is."
+  ],
+  "send": "Send this to someone who's been praying for the same thing for years.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 73,
+  "slot": "2027-01-02T18:00:00"
+ },
+ {
+  "id": "s_2027-01-02_2030_isaiah4422",
+  "vid": "15341118",
+  "ss": 40,
+  "flip": 1,
+  "ref": "Isaiah 44:22",
+  "text": "I have blotted out your transgressions like a cloud, and your sins like a mist. Return to Me, for I have redeemed you.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "Like mist when the sun comes up.",
+   "That's how gone it is."
+  ],
+  "send": "Send this to someone who can't forgive themselves.",
+  "close": "If you believe it, type Amen.",
+  "seed": 74,
+  "slot": "2027-01-02T20:30:00",
+  "cx": 0.55
+ },
+ {
+  "id": "s_2027-01-03_1000_psalm11918",
+  "vid": "18089050",
+  "ss": 22,
+  "flip": 1,
+  "ref": "Psalm 119:18",
+  "text": "Open my eyes that I may see wondrous things from Your law.",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "One line. That's the whole prayer.",
+   "Pray it before you open your Bible."
+  ],
+  "send": "Send this to someone you'd love to read with this year.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 75,
+  "slot": "2027-01-03T10:00:00",
+  "br": -0.1
+ },
+ {
+  "id": "s_2027-01-03_1200_matthe1128",
+  "vid": "31901298",
+  "ss": 45,
+  "flip": 0,
+  "ref": "Matthew 11:28",
+  "text": "Come to Me, all you who are weary and burdened, and I will give you rest.",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "He didn't say come when you're strong.",
+   "He said come tired."
+  ],
+  "send": "Send this to someone who's carrying everybody else.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 76,
+  "slot": "2027-01-03T12:00:00"
+ },
+ {
+  "id": "s_2027-01-03_1500_psalm4610",
+  "vid": "11005883",
+  "ss": 14,
+  "flip": 1,
+  "ref": "Psalm 46:10",
+  "text": "...Be still and know that I am God...",
+  "open": "God knew you needed this verse today.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "Thirty seconds.",
+   "No fixing. No planning. Just that."
+  ],
+  "send": "Send this to someone who never gets to stop.",
+  "close": "If you believe it, type Amen.",
+  "seed": 77,
+  "slot": "2027-01-03T15:00:00",
+  "br": -0.12
+ },
+ {
+  "id": "s_2027-01-03_1800_psalm234",
+  "vid": "3055764",
+  "ss": 14,
+  "flip": 1,
+  "ref": "Psalm 23:4",
+  "text": "Even though I walk through the valley of the shadow of death, I will fear no evil, for You are with me; Your rod and Your staff, they comfort me.",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "Through the valley.",
+   "Not stuck in it. Through it."
+  ],
+  "send": "Send this to someone walking through something hard.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 78,
+  "slot": "2027-01-03T18:00:00"
+ },
+ {
+  "id": "s_2027-01-03_2030_psalm621",
+  "vid": "37131190",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Psalm 62:1",
+  "text": "In God alone my soul finds rest; my salvation comes from Him.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "Tomorrow can wait till morning.",
+   "Rest first."
+  ],
+  "send": "Send this to someone who's dreading Monday.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 79,
+  "slot": "2027-01-03T20:30:00"
+ }
+]

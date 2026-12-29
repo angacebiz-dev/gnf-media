@@ -1,0 +1,172 @@
+[
+ {
+  "id": "g01",
+  "type": "verse",
+  "bg": "q01",
+  "when": "2026-12-29T07:30:00",
+  "text": "This is the day that the LORD has made; we will rejoice and be glad in it.",
+  "ref": "Psalm 118:24",
+  "caption": "God knew you needed this one this morning 🙏 Psalm 118:24 (BSB). Share it with someone who's starting a hard day.",
+  "dark": 0.42
+ },
+ {
+  "id": "g02",
+  "type": "list",
+  "bg": "q02",
+  "when": "2026-12-29T12:30:00",
+  "title": "SEND THIS TO SOMEONE WHO'S...",
+  "lines": [
+   [
+    "Worried",
+    "1 Peter 5:7"
+   ],
+   [
+    "Worn out",
+    "Isaiah 40:31"
+   ],
+   [
+    "Grieving",
+    "Psalm 34:18"
+   ],
+   [
+    "Starting over",
+    "Lamentations 3:22-23"
+   ],
+   [
+    "Alone",
+    "Deuteronomy 31:8"
+   ],
+   [
+    "Afraid",
+    "Isaiah 41:10"
+   ]
+  ],
+  "caption": "Somebody came to mind when you read this. That's who it's for. Share it with them and tell them which line is theirs.",
+  "dark": 0.42
+ },
+ {
+  "id": "g03",
+  "type": "verse",
+  "bg": "q03",
+  "when": "2026-12-29T21:30:00",
+  "text": "He gives power to the faint and increases the strength of the weak.",
+  "ref": "Isaiah 40:29",
+  "caption": "God knew you needed this verse tonight 🙏 Isaiah 40:29 (BSB). Send it to someone who's running on empty.",
+  "dark": 0.42
+ },
+ {
+  "id": "g04",
+  "type": "verse",
+  "bg": "q04",
+  "when": "2026-12-30T07:30:00",
+  "text": "God is our refuge and strength, an ever-present help in times of trouble.",
+  "ref": "Psalm 46:1",
+  "caption": "Before you check anything else today 🙏 Psalm 46:1 (BSB). Share it with someone who's in the middle of it right now.",
+  "dark": 0.42
+ },
+ {
+  "id": "g05",
+  "type": "prayer",
+  "bg": "q05",
+  "when": "2026-12-30T12:30:00",
+  "title": "A PRAYER FOR SOMEONE YOU LOVE",
+  "text": "Lord, You know who I'm thinking about right now. Be close to them today. Give them rest where they're tired, and hope where they've stopped looking for it. Let them know they're not alone. Amen.",
+  "ref": "Psalm 34:18",
+  "caption": "Pray it, then share it with the person you were thinking about. You don't have to say why.",
+  "dark": 0.42
+ },
+ {
+  "id": "g06",
+  "type": "verse",
+  "bg": "q06",
+  "when": "2026-12-30T21:30:00",
+  "text": "Cast all your anxiety on Him, because He cares for you.",
+  "ref": "1 Peter 5:7",
+  "caption": "God knew you needed this verse tonight 🙏 1 Peter 5:7 (BSB). Send it to someone who can't turn their mind off.",
+  "dark": 0.42
+ },
+ {
+  "id": "g07",
+  "type": "verse",
+  "bg": "q07",
+  "when": "2027-01-02T07:30:00",
+  "text": "Be still and know that I am God",
+  "ref": "Psalm 46:10",
+  "caption": "Two days into the year and it's already loud 🙏 Psalm 46:10 (BSB). Share it with someone who needs a quiet minute.",
+  "dark": 0.42
+ },
+ {
+  "id": "g08",
+  "type": "list",
+  "bg": "q08",
+  "when": "2027-01-02T12:30:00",
+  "title": "WHAT GOD SAYS WHEN YOU SAY...",
+  "lines": [
+   [
+    "\"I can't do this.\"",
+    "Philippians 4:13"
+   ],
+   [
+    "\"I'm too tired.\"",
+    "Matthew 11:28"
+   ],
+   [
+    "\"Nobody loves me.\"",
+    "Romans 8:38-39"
+   ],
+   [
+    "\"I messed up.\"",
+    "1 John 1:9"
+   ],
+   [
+    "\"I'm scared.\"",
+    "Isaiah 41:10"
+   ],
+   [
+    "\"I don't know what to do.\"",
+    "James 1:5"
+   ]
+  ],
+  "caption": "Which one do you say the most? Save this, and share it with someone who's been saying one of them lately.",
+  "dark": 0.42
+ },
+ {
+  "id": "g09",
+  "type": "verse",
+  "bg": "q09",
+  "when": "2027-01-02T21:30:00",
+  "text": "Weeping may stay the night, but joy comes in the morning.",
+  "ref": "Psalm 30:5",
+  "caption": "God knew you needed this verse tonight 🙏 Psalm 30:5 (BSB). Send it to someone who's had a hard night.",
+  "dark": 0.42
+ },
+ {
+  "id": "g10",
+  "type": "verse",
+  "bg": "q10",
+  "when": "2027-01-03T07:30:00",
+  "text": "The LORD is my shepherd; I shall not want.",
+  "ref": "Psalm 23:1",
+  "caption": "First Sunday of the year 🙏 Psalm 23:1 (BSB). Share it with someone you wish was sitting next to you today.",
+  "dark": 0.42
+ },
+ {
+  "id": "g11",
+  "type": "question",
+  "bg": "q11",
+  "when": "2027-01-03T12:30:00",
+  "text": "Who can we pray for today?",
+  "caption": "First name is enough. If you see a name, say a prayer for them and hit like so they know somebody did.",
+  "dark": 0.42
+ },
+ {
+  "id": "g12",
+  "type": "verse",
+  "bg": "q12",
+  "when": "2027-01-03T21:30:00",
+  "text": "I will lie down and sleep in peace, for You alone, O LORD, make me dwell in safety.",
+  "ref": "Psalm 4:8",
+  "caption": "Back to it tomorrow. God knew you needed this verse tonight 🙏 Psalm 4:8 (BSB). Send it to someone who's dreading Monday.",
+  "dark": 0.42
+ }
+]
