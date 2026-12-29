@@ -21,7 +21,7 @@ def reg(key, im, gamma=None, gain=1.0):
     P[key] = im
     r = max(W / im.width, H / im.height); b = im.resize((int(im.width * r) + 1, int(im.height * r) + 1), Image.BILINEAR)
     x0 = (b.width - W) // 2; y0 = (b.height - H) // 2
-    BG[key] = np.asarray(b.crop((x0, y0, x0 + W, y0 + H)).filter(ImageFilter.GaussianBlur(30)), np.float32) * 0.3
+    BG[key] = Image.fromarray((np.asarray(b.crop((x0, y0, x0 + W, y0 + H)).filter(ImageFilter.GaussianBlur(30)), np.float32) * 0.3).astype(np.uint8)).convert("RGBA")
 
 def paint(key, t, u, tl, f0, f1, z0, z1, ring=None, ring_at=0.6, dim=1.0, free=False):
     im = P[key]; pw, ph = im.size; u = ease(u)
@@ -34,7 +34,7 @@ def paint(key, t, u, tl, f0, f1, z0, z1, ring=None, ring_at=0.6, dim=1.0, free=F
     ow, oh = max(1, int(round((vx1 - vx0) * s))), max(1, int(round((vy1 - vy0) * s)))
     fg = im.resize((ow, oh), Image.BICUBIC, box=(vx0, vy0, vx1, vy1))
     ox, oy = BOX[0] + int(round((vx0 - x0) * s)), BOX[1] + int(round((vy0 - y0) * s))
-    base = Image.fromarray(np.clip(BG[key] * (0.97 + 0.03 * math.sin(t)), 0, 255).astype(np.uint8)).convert("RGBA")
+    base = BG[key].copy()
     d = ImageDraw.Draw(base, "RGBA")
     d.rectangle([ox - 16, oy - 16, ox + ow + 16, oy + oh + 16], fill=(0, 0, 0, 90))
     base.paste(fg, (ox, oy))
@@ -139,7 +139,7 @@ def caption(d, t, i):
 
 def verse_card(d, t, i):
     b = BEATS[i]; a = clamp((t - b["t"] + 0.3) / 0.35)
-    d.rectangle([0, 0, W, H], fill=(8, 6, 10, int(160 * a)))
+    d.rectangle([0, 0, W, H], fill=(8, 6, 10, int(125 * a)))
     words = b["text"].split()
     for size in (64, 58, 52, 46, 42):
         f = F(CORM.format(700, "italic"), size); lines, sp = wrap(d, words, f, 1380)
@@ -222,8 +222,8 @@ def frame(t):
         if t <= b["end"] + 0.5: caption(d, t, i)
         label(d, t, i)
     chapter(d, t, i); hook_text(d, t)
-    sh = Image.new("RGBA", (W, H)); sh.putalpha(lay.split()[3].filter(ImageFilter.GaussianBlur(6)).point(lambda v: int(v * 0.7)))
-    return Image.alpha_composite(Image.alpha_composite(base, sh), lay).convert("RGB")
+    sh = lay.getchannel(3).reduce(4).filter(ImageFilter.GaussianBlur(1.5)).point(lambda v: int(v * 0.7)).resize((W, H), Image.BILINEAR)
+    base = base.convert("RGB"); base.paste((0, 0, 0), (0, 0, W, H), sh); base.paste(lay.convert("RGB"), (0, 0), lay.getchannel(3)); return base
 
 if __name__ == "__main__":
     if "--frames" in sys.argv:
@@ -234,9 +234,9 @@ if __name__ == "__main__":
     ci, cn = (int(sys.argv[sys.argv.index("--chunk") + 1]), int(sys.argv[sys.argv.index("--chunk") + 2])) if "--chunk" in sys.argv else (0, 1)
     N = int(DUR * FPS); n0, n1 = N * ci // cn, N * (ci + 1) // cn
     pr = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", f"{DIR}/chunk_{ci}.mp4"], stdin=subprocess.PIPE)
+                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", f"{DIR}/part_{ci:02d}.mp4"], stdin=subprocess.PIPE)
     import time; t0 = time.time()
     for n in range(n0, n1):
         pr.stdin.write(frame(n / FPS).tobytes())
         if (n - n0) % 900 == 0: print(f"chunk {ci}: {n - n0}/{n1 - n0} frames, {time.time() - t0:.0f}s", flush=True)
-    pr.stdin.close(); pr.wait(); print("CHUNK OK", ci)
+    pr.stdin.close(); assert pr.wait() == 0; os.replace(f"{DIR}/part_{ci:02d}.mp4", f"{DIR}/chunk_{ci:02d}.mp4"); print("CHUNK OK", ci)

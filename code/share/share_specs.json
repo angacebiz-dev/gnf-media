@@ -549,5 +549,359 @@
   "close": "Type Amen if you're trusting Him.",
   "seed": 79,
   "slot": "2027-01-03T20:30:00"
+ },
+ {
+  "id": "s_2027-01-04_1000_isaiah4031",
+  "vid": "15499824",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Isaiah 40:31",
+  "text": "...those who wait upon the LORD will renew their strength; they will mount up with wings like eagles; they will run and not grow weary, they will walk and not faint.",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "Some days you'll soar.",
+   "Some days walking is enough."
+  ],
+  "send": "Send this to someone going back to work today.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 80,
+  "slot": "2027-01-04T10:00:00"
+ },
+ {
+  "id": "s_2027-01-04_1200_matthew634",
+  "vid": "29160489",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Matthew 6:34",
+  "text": "Therefore do not worry about tomorrow, for tomorrow will worry about itself. Today has enough trouble of its own.",
+  "open": "God knew you needed this verse today.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "You only have to carry today."
+  ],
+  "send": "Send this to someone who's already worried about the whole year.",
+  "close": "If you believe it, type Amen.",
+  "seed": 81,
+  "slot": "2027-01-04T12:00:00"
+ },
+ {
+  "id": "s_2027-01-04_1500_galatians69",
+  "vid": "10358039",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Galatians 6:9",
+  "text": "Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up.",
+  "open": "God knew you needed this verse today.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "Nobody may have noticed what you did.",
+   "God did."
+  ],
+  "send": "Send this to someone who keeps showing up for everybody else.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 82,
+  "slot": "2027-01-04T15:00:00"
+ },
+ {
+  "id": "s_2027-01-04_1800_psalm5522",
+  "vid": "5382494",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Psalm 55:22",
+  "text": "Cast your burden upon the LORD and He will sustain you...",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "You don't have to put it down gently.",
+   "Just give it to Him."
+  ],
+  "send": "Send this to someone who's carrying too much.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 83,
+  "slot": "2027-01-04T18:00:00"
+ },
+ {
+  "id": "s_2027-01-04_2030_psalm1272",
+  "vid": "856148",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Psalm 127:2",
+  "text": "In vain you rise early and stay up late, toiling for bread to eat— for He gives sleep to His beloved.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "You did enough today.",
+   "You can rest now."
+  ],
+  "send": "Send this to someone who never stops working.",
+  "close": "If you believe it, type Amen.",
+  "seed": 84,
+  "slot": "2027-01-04T20:30:00"
+ },
+ {
+  "id": "s_2027-01-05_1000_psalm9014",
+  "vid": "18979877",
+  "ss": 6,
+  "flip": 1,
+  "ref": "Psalm 90:14",
+  "text": "Satisfy us in the morning with Your loving devotion, that we may sing for joy and be glad all our days.",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "Ask Him for a good day.",
+   "Before the phone gets you."
+  ],
+  "send": "Send this to someone who wakes up already tired.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 85,
+  "slot": "2027-01-05T10:00:00"
+ },
+ {
+  "id": "s_2027-01-05_1200_proverbs356",
+  "vid": "31901298",
+  "ss": 44,
+  "flip": 1,
+  "ref": "Proverbs 3:5-6",
+  "text": "Trust in the LORD with all your heart, and lean not on your own understanding; in all your ways acknowledge Him, and He will make your paths straight.",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "It doesn't have to make sense to you yet."
+  ],
+  "send": "Send this to someone with a big decision to make.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 86,
+  "slot": "2027-01-05T12:00:00"
+ },
+ {
+  "id": "s_2027-01-05_1500_james15",
+  "vid": "29160489",
+  "ss": 28,
+  "flip": 1,
+  "ref": "James 1:5",
+  "text": "Now if any of you lacks wisdom, he should ask God, who gives generously to all without finding fault, and it will be given to him.",
+  "open": "God knew you needed this verse today.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "He won't make you feel dumb for asking."
+  ],
+  "send": "Send this to someone who doesn't know what to do next.",
+  "close": "If you believe it, type Amen.",
+  "seed": 87,
+  "slot": "2027-01-05T15:00:00"
+ },
+ {
+  "id": "s_2027-01-05_1800_john1633",
+  "vid": "12520339",
+  "ss": 50,
+  "flip": 0,
+  "ref": "John 16:33",
+  "text": "...In the world you will have tribulation. But take courage; I have overcome the world!",
+  "open": "God knew you needed this verse today.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "He never said it would be easy.",
+   "He said He already won."
+  ],
+  "send": "Send this to someone who's having a rough start to the year.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 88,
+  "slot": "2027-01-05T18:00:00"
+ },
+ {
+  "id": "s_2027-01-05_2030_psalm12112",
+  "vid": "3055764",
+  "ss": 26,
+  "flip": 0,
+  "ref": "Psalm 121:1-2",
+  "text": "I lift up my eyes to the hills. From where does my help come? My help comes from the LORD, the Maker of heaven and earth.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "The One who made all of this is the One helping you."
+  ],
+  "send": "Send this to someone who needs help and won't ask for it.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 89,
+  "slot": "2027-01-05T20:30:00"
+ },
+ {
+  "id": "s_2027-01-06_1000_psalm375",
+  "vid": "13249112",
+  "ss": 12,
+  "flip": 1,
+  "ref": "Psalm 37:5",
+  "text": "Commit your way to the LORD; trust in Him...",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "Before you plan it, hand it over."
+  ],
+  "send": "Send this to someone starting something new.",
+  "close": "If you believe it, type Amen.",
+  "seed": 90,
+  "slot": "2027-01-06T10:00:00"
+ },
+ {
+  "id": "s_2027-01-06_1200_hebrews416",
+  "vid": "10358039",
+  "ss": 30,
+  "flip": 1,
+  "ref": "Hebrews 4:16",
+  "text": "Let us then approach the throne of grace with confidence, so that we may receive mercy and find grace to help us in our time of need.",
+  "open": "God knew you needed this verse today.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "Not after you clean yourself up.",
+   "In your time of need."
+  ],
+  "send": "Send this to someone who thinks God is mad at them.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 91,
+  "slot": "2027-01-06T12:00:00"
+ },
+ {
+  "id": "s_2027-01-06_1500_2corinthians129",
+  "vid": "11005883",
+  "ss": 30,
+  "flip": 0,
+  "ref": "2 Corinthians 12:9",
+  "text": "...My grace is sufficient for you, for My power is perfected in weakness...",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "You don't have to be strong today.",
+   "He is."
+  ],
+  "send": "Send this to someone who's tired of being the strong one.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 92,
+  "slot": "2027-01-06T15:00:00",
+  "br": -0.12
+ },
+ {
+  "id": "s_2027-01-06_1800_isaiah263",
+  "vid": "15341118",
+  "ss": 34,
+  "flip": 0,
+  "ref": "Isaiah 26:3",
+  "text": "You will keep in perfect peace the steadfast of mind, because he trusts in You.",
+  "open": "God knew you needed this verse today.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "Your mind keeps running.",
+   "Point it back at Him. As many times as it takes."
+  ],
+  "send": "Send this to someone who overthinks everything.",
+  "close": "If you believe it, type Amen.",
+  "seed": 93,
+  "slot": "2027-01-06T18:00:00"
+ },
+ {
+  "id": "s_2027-01-06_2030_psalm6367",
+  "vid": "35064512",
+  "ss": 26,
+  "flip": 1,
+  "ref": "Psalm 63:6-7",
+  "text": "When I remember You on my bed, I think of You through the watches of the night. For You are my help; I will sing for joy in the shadow of Your wings.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "Awake again? You've got company."
+  ],
+  "send": "Send this to someone who can't sleep.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 94,
+  "slot": "2027-01-06T20:30:00"
+ },
+ {
+  "id": "s_2027-01-07_1000_psalm1005",
+  "vid": "30720834",
+  "ss": 3,
+  "flip": 1,
+  "ref": "Psalm 100:5",
+  "text": "For the LORD is good, and His loving devotion endures forever; His faithfulness continues to all generations.",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "He was good to the ones who came before you.",
+   "He'll be good to you."
+  ],
+  "send": "Send this to someone who prayed for you.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 95,
+  "slot": "2027-01-07T10:00:00"
+ },
+ {
+  "id": "s_2027-01-07_1200_micah78",
+  "vid": "5382494",
+  "ss": 1,
+  "flip": 1,
+  "ref": "Micah 7:8",
+  "text": "...Though I have fallen, I will arise; though I sit in darkness, the LORD will be my light.",
+  "open": "God knew you needed this verse today.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "Falling isn't the end of the sentence."
+  ],
+  "send": "Send this to someone who messed up and feels stuck there.",
+  "close": "If you believe it, type Amen.",
+  "seed": 96,
+  "slot": "2027-01-07T12:00:00"
+ },
+ {
+  "id": "s_2027-01-07_1500_john1427",
+  "vid": "18089050",
+  "ss": 22,
+  "flip": 1,
+  "ref": "John 14:27",
+  "text": "Peace I leave with you; My peace I give to you. I do not give to you as the world gives. Do not let your hearts be troubled; do not be afraid.",
+  "open": "God knew you needed this verse today.",
+  "read": "Listen to it once. Then pass it on to somebody you love.",
+  "hope": [
+   "The world gives peace when everything's fine.",
+   "He gives it when it isn't."
+  ],
+  "send": "Send this to someone who's scared right now.",
+  "close": "Type Amen if you're trusting Him.",
+  "seed": 97,
+  "slot": "2027-01-07T15:00:00"
+ },
+ {
+  "id": "s_2027-01-07_1800_psalm2714",
+  "vid": "4644481",
+  "ss": 3,
+  "flip": 1,
+  "ref": "Psalm 27:14",
+  "text": "Wait patiently for the LORD; be strong and courageous. Wait patiently for the LORD!",
+  "open": "God knew you needed this verse today.",
+  "read": "Read it with me. And when it's done, send it to someone you love.",
+  "hope": [
+   "He said it twice.",
+   "He knew waiting would be hard."
+  ],
+  "send": "Send this to someone who's still waiting.",
+  "close": "And if God's been good to you, type Amen.",
+  "seed": 98,
+  "slot": "2027-01-07T18:00:00"
+ },
+ {
+  "id": "s_2027-01-07_2030_zephaniah317",
+  "vid": "856148",
+  "ss": 8,
+  "flip": 1,
+  "ref": "Zephaniah 3:17",
+  "text": "The LORD your God is among you; He is mighty to save. He will rejoice over you with gladness; He will quiet you with His love; He will rejoice over you with singing.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Say it out loud with me. Then send it to someone you love.",
+  "hope": [
+   "He's not tired of you.",
+   "He's singing over you."
+  ],
+  "send": "Send this to someone who doesn't feel loved tonight.",
+  "close": "If you believe it, type Amen.",
+  "seed": 99,
+  "slot": "2027-01-07T20:30:00"
  }
 ]

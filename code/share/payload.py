@@ -10,7 +10,7 @@ def base(dt): return dict(autoPublish=True,draft=False,firstCommentText="",hasNo
 def combo(dt):
     s=specs[dt]
     return dict(base(dt),text=cap(s),media=[f"{RAW}sv/{s['id']}.mp4"],videoCoverMilliseconds=200,providers=[dict(network=n) for n in ("tiktok","facebook","instagram")],
-      tiktokData=dict(privacyOption="PUBLIC_TO_EVERYONE",isAigc=True),facebookData=dict(type="REEL",title=f"God knew you needed this verse: {s['ref']}"),instagramData=dict(type="REEL",showReelOnFeed=True,isAiGenerated=True))
+      tiktokData=dict(title=f"God knew you needed this verse: {s['ref']}",privacyOption="PUBLIC_TO_EVERYONE",isAigc=True),facebookData=dict(type="REEL",title=f"God knew you needed this verse: {s['ref']}"),instagramData=dict(type="REEL",showReelOnFeed=True,isAiGenerated=True))
 def photo(dt):
     c=cards[dt]; return dict(base(dt),text=c["caption"]+" #bibleverse #faith #jesus #hope",media=[f"{RAW}ig/{c['id']}_{dt[:10]}.jpg"],providers=[dict(network="facebook"),dict(network="instagram")],facebookData=dict(type="POST"),instagramData=dict(type="POST",isAiGenerated=False))
 def ytonly(p):
