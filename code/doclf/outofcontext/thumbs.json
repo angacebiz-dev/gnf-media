@@ -1,0 +1,5 @@
+[
+{"out":"v10/thumb_A.jpg","img":"im/knock2.jpg","crop":[200,1150,2250,2303],"shade":"left","lines":["WE ALL","*GOT THIS","*WRONG"],"size":120},
+{"out":"v10/thumb_B.jpg","img":"im/battle.jpg","crop":[0,60,1686,1008],"shade":"left","lines":["\"BE STILL\"","*WASN'T","*CALM"],"size":120},
+{"out":"v10/thumb_C.jpg","img":"im/cana.jpg","crop":[0,150,1686,1098],"shade":"bottom","lines":["OUT OF *CONTEXT"],"size":128}
+]
