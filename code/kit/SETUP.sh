@@ -7,4 +7,4 @@ pip install --break-system-packages -q kokoro-onnx soundfile numpy pillow scipy
 U=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s models/$f ] || curl -sSL -o models/$f $U/$f; done
 cd fonts; for p in montserrat cormorant-garamond; do npm pack -s @fontsource/$p@5.3.0; mkdir -p fontsource-$p-5.3.0; tar xzf fontsource-$p-5.3.0.tgz -C fontsource-$p-5.3.0; done
-echo SETUP OK
+cp -n $R/code/share/clips/*.mp4 /home/claude/gnf/vid/; echo SETUP OK
