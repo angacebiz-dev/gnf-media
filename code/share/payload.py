@@ -32,7 +32,7 @@ for p in S:
             have.add(dt)
             if day==D: out("COMBO "+dt,p,combo(dt))
         elif CONV[dt][:10]==D: out("PHOTO "+dt+" -> "+CONV[dt],p,photo(CONV[dt]))
-for dt in specs:
-    if dt[:10]==D and dt[11:] in("15:00","18:00") and dt not in have: out("CREATE "+dt,None,combo(dt))
+for dt in sorted(specs):
+    if dt[:10]==D and (dt[11:] in("15:00","18:00") or dt>="2027-01-04") and dt not in have: out("CREATE "+dt,None,combo(dt))
 for dt in NEWPHOTO:
     if dt[:10]==D: out("CREATEPHOTO "+dt,None,photo(dt))
