@@ -903,5 +903,242 @@
   "close": "If you believe it, type Amen.",
   "seed": 99,
   "slot": "2027-01-07T20:30:00"
+ },
+ {
+  "id": "f_2026-12-31_2030_psalm3115",
+  "vid": "35064512",
+  "ss": 28,
+  "flip": 1,
+  "ref": "Psalm 31:15",
+  "text": "My times are in Your hands...",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Read it with me, slowly.",
+  "hope": [
+   "This year was in His hands.",
+   "So is the next one."
+  ],
+  "send": "What are you leaving in His hands tonight?",
+  "close": "Follow for more.",
+  "seed": 564,
+  "gm": 1.15,
+  "fbslot": "2026-12-31T20:30"
+ },
+ {
+  "id": "f_2027-01-01_1000_genesi11",
+  "vid": "30720834",
+  "ss": 0,
+  "flip": 0,
+  "ref": "Genesis 1:1",
+  "text": "In the beginning God created the heavens and the earth.",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Listen to it once, all the way through.",
+  "hope": [
+   "First verse in the Bible. First morning of the year.",
+   "He's still good at beginnings."
+  ],
+  "send": "What are you hoping God begins in you this year?",
+  "close": "Follow for more.",
+  "seed": 565,
+  "fbslot": "2027-01-01T10:00"
+ },
+ {
+  "id": "f_2027-01-01_1200_deuter318",
+  "vid": "18979877",
+  "ss": 3,
+  "flip": 0,
+  "ref": "Deuteronomy 31:8",
+  "text": "The LORD Himself goes before you; He will be with you. He will never leave you nor forsake you. Do not be afraid or discouraged.",
+  "open": "God knew you needed this verse today.",
+  "read": "Say it out loud with me.",
+  "hope": [
+   "You don't know what this year holds.",
+   "He's already there."
+  ],
+  "send": "What are you walking into this year?",
+  "close": "Follow for more.",
+  "seed": 566,
+  "fbslot": "2027-01-01T12:00"
+ },
+ {
+  "id": "f_2027-01-01_2030_exodus3314",
+  "vid": "15341118",
+  "ss": 8,
+  "flip": 0,
+  "ref": "Exodus 33:14",
+  "text": "...My Presence will go with you, and I will give you rest.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Read it with me, slowly.",
+  "hope": [
+   "First night of the year.",
+   "You're not starting it alone."
+  ],
+  "send": "Where do you need His rest tonight?",
+  "close": "Follow for more.",
+  "seed": 569,
+  "cx": 0.35,
+  "fbslot": "2027-01-01T20:30"
+ },
+ {
+  "id": "f_2027-01-02_1000_psalm119105",
+  "vid": "28464401",
+  "ss": 0,
+  "flip": 1,
+  "ref": "Psalm 119:105",
+  "text": "Your word is a lamp to my feet and a light to my path.",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Listen to it once, all the way through.",
+  "hope": [
+   "A lamp doesn't show you the whole road.",
+   "It shows you the next step."
+  ],
+  "send": "What step is He showing you right now?",
+  "close": "Follow for more.",
+  "seed": 570,
+  "fbslot": "2027-01-02T10:00"
+ },
+ {
+  "id": "f_2027-01-02_1200_isaiah557",
+  "vid": "4644521",
+  "ss": 31,
+  "flip": 1,
+  "ref": "Isaiah 55:7",
+  "text": "...let him return to the LORD, that He may have compassion, and to our God, for He will freely pardon.",
+  "open": "God knew you needed this verse today.",
+  "read": "Say it out loud with me.",
+  "hope": [
+   "Freely.",
+   "Not after you clean yourself up."
+  ],
+  "send": "What would coming back look like for you?",
+  "close": "Follow for more.",
+  "seed": 571,
+  "fbslot": "2027-01-02T12:00"
+ },
+ {
+  "id": "f_2027-01-02_2030_isaiah4422",
+  "vid": "15341118",
+  "ss": 40,
+  "flip": 0,
+  "ref": "Isaiah 44:22",
+  "text": "I have blotted out your transgressions like a cloud, and your sins like a mist. Return to Me, for I have redeemed you.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Read it with me, slowly.",
+  "hope": [
+   "Like mist when the sun comes up.",
+   "That's how gone it is."
+  ],
+  "send": "What do you need to stop holding against yourself?",
+  "close": "Follow for more.",
+  "seed": 574,
+  "cx": 0.55,
+  "fbslot": "2027-01-02T20:30"
+ },
+ {
+  "id": "f_2027-01-03_1000_psalm11918",
+  "vid": "18089050",
+  "ss": 22,
+  "flip": 0,
+  "ref": "Psalm 119:18",
+  "text": "Open my eyes that I may see wondrous things from Your law.",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Listen to it once, all the way through.",
+  "hope": [
+   "One line. That's the whole prayer.",
+   "Pray it before you open your Bible."
+  ],
+  "send": "What are you reading in the Bible right now?",
+  "close": "Follow for more.",
+  "seed": 575,
+  "br": -0.1,
+  "fbslot": "2027-01-03T10:00"
+ },
+ {
+  "id": "f_2027-01-03_1200_matthe1128",
+  "vid": "31901298",
+  "ss": 45,
+  "flip": 1,
+  "ref": "Matthew 11:28",
+  "text": "Come to Me, all you who are weary and burdened, and I will give you rest.",
+  "open": "God knew you needed this verse today.",
+  "read": "Say it out loud with me.",
+  "hope": [
+   "He didn't say come when you're strong.",
+   "He said come tired."
+  ],
+  "send": "What have you been carrying?",
+  "close": "Follow for more.",
+  "seed": 576,
+  "fbslot": "2027-01-03T12:00"
+ },
+ {
+  "id": "f_2027-01-03_2030_psalm621",
+  "vid": "37131190",
+  "ss": 0,
+  "flip": 1,
+  "ref": "Psalm 62:1",
+  "text": "In God alone my soul finds rest; my salvation comes from Him.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Read it with me, slowly.",
+  "hope": [
+   "Tomorrow can wait till morning.",
+   "Rest first."
+  ],
+  "send": "What helps you slow down on a Sunday night?",
+  "close": "Follow for more.",
+  "seed": 579,
+  "fbslot": "2027-01-03T20:30"
+ },
+ {
+  "id": "f_2027-01-04_1000_isaiah4031",
+  "vid": "15499824",
+  "ss": 0,
+  "flip": 1,
+  "ref": "Isaiah 40:31",
+  "text": "...those who wait upon the LORD will renew their strength; they will mount up with wings like eagles; they will run and not grow weary, they will walk and not faint.",
+  "open": "God knew you needed this verse this morning.",
+  "read": "Listen to it once, all the way through.",
+  "hope": [
+   "Some days you'll soar.",
+   "Some days walking is enough."
+  ],
+  "send": "Which one is today? Soaring, running, or walking?",
+  "close": "Follow for more.",
+  "seed": 580,
+  "fbslot": "2027-01-04T10:00"
+ },
+ {
+  "id": "f_2027-01-04_1200_matthew634",
+  "vid": "29160489",
+  "ss": 0,
+  "flip": 1,
+  "ref": "Matthew 6:34",
+  "text": "Therefore do not worry about tomorrow, for tomorrow will worry about itself. Today has enough trouble of its own.",
+  "open": "God knew you needed this verse today.",
+  "read": "Say it out loud with me.",
+  "hope": [
+   "You only have to carry today."
+  ],
+  "send": "What's one thing you can leave for tomorrow?",
+  "close": "Follow for more.",
+  "seed": 581,
+  "fbslot": "2027-01-04T12:00"
+ },
+ {
+  "id": "f_2027-01-04_2030_psalm1272",
+  "vid": "856148",
+  "ss": 0,
+  "flip": 1,
+  "ref": "Psalm 127:2",
+  "text": "In vain you rise early and stay up late, toiling for bread to eat— for He gives sleep to His beloved.",
+  "open": "God knew you needed this verse tonight.",
+  "read": "Read it with me, slowly.",
+  "hope": [
+   "You did enough today.",
+   "You can rest now."
+  ],
+  "send": "What can wait until morning?",
+  "close": "Follow for more.",
+  "seed": 584,
+  "fbslot": "2027-01-04T20:30"
  }
 ]

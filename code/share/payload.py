@@ -2,7 +2,7 @@
 import json,sys
 D=sys.argv[1]; RAW="https://raw.githubusercontent.com/angacebiz-dev/gnf-media/main/"
 S=json.load(open("share/sched_before.json")); S=S if isinstance(S,list) else list(S.values())[0]
-specs={s["slot"][:16]:s for s in json.load(open("share_specs.json"))}
+specs={s["slot"][:16]:s for s in json.load(open("share_specs.json")) if "slot" in s}
 cards={c["when"][:16]:c for c in json.load(open("cards4.json"))}
 TAGS="#bibleverse #verseoftheday #christiantiktok #jesus #faith"
 def cap(s): return f'{s["open"].rstrip(".")} 🙏 {s["ref"]} (BSB). {s["send"]} {s["close"]} Narration voice made with AI tools. {TAGS}'
